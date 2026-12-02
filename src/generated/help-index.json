@@ -1,0 +1,1289 @@
+{
+  "docs": [
+    {
+      "slug": "shipping",
+      "title": "Shipping and delivery times",
+      "category": "Orders and delivery",
+      "summary": "How long delivery takes, what it costs, and what to do if a parcel stops moving.",
+      "order": 1,
+      "headings": [
+        {
+          "heading": "Delivery times",
+          "anchor": "delivery-times"
+        },
+        {
+          "heading": "Shipping costs",
+          "anchor": "shipping-costs"
+        },
+        {
+          "heading": "Where we deliver",
+          "anchor": "where-we-deliver"
+        },
+        {
+          "heading": "If your parcel stops moving",
+          "anchor": "if-your-parcel-stops-moving"
+        }
+      ],
+      "html": "<h2 id=\"delivery-times\">Delivery times</h2>\n<p>Orders placed before 1 pm on a weekday leave our warehouse the same day. Orders placed later, or at the weekend, leave on the next business day.</p>\n<ul>\n<li><strong>Standard delivery:</strong> 3 to 5 business days.</li>\n<li><strong>Express delivery:</strong> 1 to 2 business days. Express is not available for bikes.</li>\n<li><strong>Bikes:</strong> 5 to 8 business days. A bike box is 140 cm long and travels by freight, so someone has to be home to sign for it. The courier texts you a two-hour delivery window the evening before.</li>\n</ul>\n<h2 id=\"shipping-costs\">Shipping costs</h2>\n<p>Standard delivery is free on orders over $75 and costs $6 below that. Express delivery costs $18. Bike delivery is free, whatever the order total.</p>\n<h2 id=\"where-we-deliver\">Where we deliver</h2>\n<p>We deliver to home and work addresses. We can&#39;t send bikes to parcel lockers or PO boxes because the box won&#39;t fit. Accessories and clothing can go to a parcel locker.</p>\n<h2 id=\"if-your-parcel-stops-moving\">If your parcel stops moving</h2>\n<p>Tracking sometimes pauses for a day while a parcel changes depots. If the status hasn&#39;t changed for 3 business days, contact us with your order number and we will chase the courier.</p>\n"
+    },
+    {
+      "slug": "international-shipping",
+      "title": "International orders",
+      "category": "Orders and delivery",
+      "summary": "Which countries we ship to, who pays import duties, and why e-bikes stay at home.",
+      "order": 2,
+      "headings": [
+        {
+          "heading": "Countries we ship to",
+          "anchor": "countries-we-ship-to"
+        },
+        {
+          "heading": "International delivery times",
+          "anchor": "international-delivery-times"
+        },
+        {
+          "heading": "Duties and taxes",
+          "anchor": "duties-and-taxes"
+        },
+        {
+          "heading": "E-bikes and batteries",
+          "anchor": "e-bikes-and-batteries"
+        }
+      ],
+      "html": "<h2 id=\"countries-we-ship-to\">Countries we ship to</h2>\n<p>We ship accessories, clothing and parts to 14 countries. Bikes ship to 6 of them. Checkout shows the full list once you enter your delivery address, and it hides the bikes we can&#39;t send to your country.</p>\n<h2 id=\"international-delivery-times\">International delivery times</h2>\n<p>International orders take 6 to 12 business days. Bikes sent abroad take 10 to 15 business days because they clear customs as freight.</p>\n<h2 id=\"duties-and-taxes\">Duties and taxes</h2>\n<p>Our prices don&#39;t include import duties or local sales tax. The courier collects them from you before delivery. If you refuse to pay and the parcel comes back to us, we refund the order minus the return freight cost.</p>\n<h2 id=\"e-bikes-and-batteries\">E-bikes and batteries</h2>\n<p>We can&#39;t ship e-bikes or loose e-bike batteries outside the country. Batteries over 100 Wh count as dangerous goods for international freight, and ours are 500 Wh.</p>\n"
+    },
+    {
+      "slug": "order-tracking",
+      "title": "Tracking your order",
+      "category": "Orders and delivery",
+      "summary": "Where to find your tracking link and what each tracking status means.",
+      "order": 3,
+      "headings": [
+        {
+          "heading": "Finding your tracking link",
+          "anchor": "finding-your-tracking-link"
+        },
+        {
+          "heading": "What the tracking statuses mean",
+          "anchor": "what-the-tracking-statuses-mean"
+        },
+        {
+          "heading": "Marked as delivered but nothing arrived",
+          "anchor": "marked-as-delivered-but-nothing-arrived"
+        }
+      ],
+      "html": "<h2 id=\"finding-your-tracking-link\">Finding your tracking link</h2>\n<p>When your order leaves the warehouse we send an email titled &quot;Your Northwind order is on its way&quot; with a tracking link. It arrives within one business day of dispatch, so check your spam folder if you haven&#39;t seen it.</p>\n<p>You can also track any order on the Order status page. Enter your order number, which starts with NW-, and the email address you ordered with. You don&#39;t need an account.</p>\n<h2 id=\"what-the-tracking-statuses-mean\">What the tracking statuses mean</h2>\n<ul>\n<li><strong>Label created:</strong> we have packed your order and booked the courier. It hasn&#39;t been collected yet.</li>\n<li><strong>In transit:</strong> the courier has it and it is moving between depots.</li>\n<li><strong>Out for delivery:</strong> it is on the van today.</li>\n<li><strong>Delivered:</strong> the courier marked it delivered, with a photo or signature.</li>\n<li><strong>Exception:</strong> something went wrong, usually a wrong address or a missed freight booking. The courier will contact you, and so will we.</li>\n</ul>\n<h2 id=\"marked-as-delivered-but-nothing-arrived\">Marked as delivered but nothing arrived</h2>\n<p>Check with neighbours and around your building first, and wait one business day, because couriers sometimes scan parcels early. If it still hasn&#39;t turned up, contact us within 7 days of the delivery date. We open a trace with the courier and send a replacement or a refund once the trace closes, usually within 5 business days.</p>\n"
+    },
+    {
+      "slug": "order-changes",
+      "title": "Changing or cancelling an order",
+      "category": "Orders and delivery",
+      "summary": "How to cancel, change an address or swap an item before your order ships.",
+      "order": 4,
+      "headings": [
+        {
+          "heading": "Cancelling an order",
+          "anchor": "cancelling-an-order"
+        },
+        {
+          "heading": "Changing your address or items",
+          "anchor": "changing-your-address-or-items"
+        },
+        {
+          "heading": "When the refund arrives",
+          "anchor": "when-the-refund-arrives"
+        }
+      ],
+      "html": "<h2 id=\"cancelling-an-order\">Cancelling an order</h2>\n<p>For 60 minutes after you place an order, you can cancel it yourself with the &quot;Cancel order&quot; link in your confirmation email. After that, contact us with your order number. If we haven&#39;t packed it yet, we cancel it. Once an order has left the warehouse it can&#39;t be cancelled, but you can return it when it arrives.</p>\n<h2 id=\"changing-your-address-or-items\">Changing your address or items</h2>\n<p>We can change the delivery address, or swap a size or colour, until the order is packed. Contact us with your order number and the change. Once the courier has the parcel we can&#39;t redirect it, though most couriers let you choose a new delivery day from the tracking page.</p>\n<h2 id=\"when-the-refund-arrives\">When the refund arrives</h2>\n<p>Refunds for cancelled orders go back to your original payment method within 2 business days. Your bank can take another 3 to 5 days to show the money.</p>\n"
+    },
+    {
+      "slug": "returns",
+      "title": "Returns and refunds",
+      "category": "Returns and warranty",
+      "summary": "The 30-day return window, how to send something back, and when you get your money.",
+      "order": 5,
+      "headings": [
+        {
+          "heading": "Return window",
+          "anchor": "return-window"
+        },
+        {
+          "heading": "How to start a return",
+          "anchor": "how-to-start-a-return"
+        },
+        {
+          "heading": "Return shipping costs",
+          "anchor": "return-shipping-costs"
+        },
+        {
+          "heading": "When you get your refund",
+          "anchor": "when-you-get-your-refund"
+        },
+        {
+          "heading": "Items we can't take back",
+          "anchor": "items-we-cant-take-back"
+        }
+      ],
+      "html": "<h2 id=\"return-window\">Return window</h2>\n<p>You can return most items within 30 days of delivery. Bikes can come back within 30 days too, as long as they are unridden apart from a test ride on a clean, dry surface, with no scratches on the frame and the original box to ship it in.</p>\n<h2 id=\"how-to-start-a-return\">How to start a return</h2>\n<p>Go to the Returns page, enter your order number and email address, and choose the items you&#39;re sending back. For parcels, print the label we give you and drop the parcel at any courier point. For bikes, we email you a freight booking and the courier collects the box from your door.</p>\n<h2 id=\"return-shipping-costs\">Return shipping costs</h2>\n<p>Returns are free if the item is faulty or we sent the wrong thing. Otherwise we take $8 off the refund for a parcel and $49 for a bike, to cover the courier.</p>\n<h2 id=\"when-you-get-your-refund\">When you get your refund</h2>\n<p>We refund you within 5 business days of the return reaching our warehouse. The money goes back to the payment method you used. If you paid with a gift card, we refund that part as gift card credit.</p>\n<h2 id=\"items-we-cant-take-back\">Items we can&#39;t take back</h2>\n<p>We can&#39;t accept returns of bib shorts, underwear or chamois cream once the hygiene seal is open, custom-built wheels, or gift cards. Faulty items are covered by the warranty instead.</p>\n"
+    },
+    {
+      "slug": "exchanges",
+      "title": "Exchanging for a different size",
+      "category": "Returns and warranty",
+      "summary": "Free size exchanges on clothing, helmets and unridden bikes.",
+      "order": 6,
+      "headings": [
+        {
+          "heading": "Clothing and helmets",
+          "anchor": "clothing-and-helmets"
+        },
+        {
+          "heading": "Bikes",
+          "anchor": "bikes"
+        },
+        {
+          "heading": "If the new size is out of stock",
+          "anchor": "if-the-new-size-is-out-of-stock"
+        }
+      ],
+      "html": "<h2 id=\"clothing-and-helmets\">Clothing and helmets</h2>\n<p>Size exchanges on clothing, shoes and helmets are free within 30 days of delivery. Start a return, choose &quot;Exchange&quot; and pick the new size. We send the new item as soon as the courier scans your return, so you aren&#39;t waiting for it to reach us.</p>\n<h2 id=\"bikes\">Bikes</h2>\n<p>Each bike gets one free frame-size exchange within 30 days of delivery, as long as it is unridden apart from a test ride. Contact us with your order number and the size you want. The courier delivers the new bike and collects the old one on the same visit, in its original box.</p>\n<p>If you aren&#39;t sure which size to switch to, check the sizing guide or book a free fit check at one of our stores first.</p>\n<h2 id=\"if-the-new-size-is-out-of-stock\">If the new size is out of stock</h2>\n<p>If the size you want is sold out, we refund you in full instead, including any shipping you paid. You can also wait for the restock date shown on the product page and keep your current item until then.</p>\n"
+    },
+    {
+      "slug": "warranty",
+      "title": "Warranty coverage",
+      "category": "Returns and warranty",
+      "summary": "What the frame, component and e-bike warranties cover, what they don't, and how to claim.",
+      "order": 7,
+      "headings": [
+        {
+          "heading": "Frames",
+          "anchor": "frames"
+        },
+        {
+          "heading": "Components and e-bike parts",
+          "anchor": "components-and-e-bike-parts"
+        },
+        {
+          "heading": "What the warranty doesn't cover",
+          "anchor": "what-the-warranty-doesnt-cover"
+        },
+        {
+          "heading": "Making a claim",
+          "anchor": "making-a-claim"
+        },
+        {
+          "heading": "Crash replacement",
+          "anchor": "crash-replacement"
+        }
+      ],
+      "html": "<h2 id=\"frames\">Frames</h2>\n<p>Aluminium and steel frames on our Talus, Skerry and Fernway bikes have a lifetime warranty against manufacturing defects for the original owner. Carbon frames are covered for 5 years. Keep your order confirmation, because we ask for it with any claim.</p>\n<h2 id=\"components-and-e-bike-parts\">Components and e-bike parts</h2>\n<p>Northwind-branded parts, such as wheels, bars, stems and saddles, are covered for 2 years. E-bike motors and batteries are covered for 2 years or 500 full charge cycles, whichever comes first. Parts made by other brands carry their maker&#39;s warranty, but you claim through us and we deal with the maker.</p>\n<h2 id=\"what-the-warranty-doesnt-cover\">What the warranty doesn&#39;t cover</h2>\n<p>The warranty covers defects in materials and workmanship. It doesn&#39;t cover crash damage, normal wear on tyres, brake pads, chains, cassettes and grips, damage from incorrect assembly, bikes used for rental or delivery fleets, or frames that have been modified, drilled or repainted.</p>\n<h2 id=\"making-a-claim\">Making a claim</h2>\n<p>Send us photos of the problem, your order number and the frame serial number, which is stamped under the bottom bracket where the cranks meet the frame. You can also bring the bike to either store. We reply with a decision within 5 business days and repair or replace the part at no cost if the claim is approved.</p>\n<h2 id=\"crash-replacement\">Crash replacement</h2>\n<p>If you crash and break a frame the warranty doesn&#39;t cover, you can buy a replacement frame at 40% off within 3 years of your original purchase.</p>\n"
+    },
+    {
+      "slug": "sizing",
+      "title": "Choosing your bike size",
+      "category": "Your bike",
+      "summary": "A height chart for our frames, what to do between sizes, and how to measure your inseam.",
+      "order": 8,
+      "headings": [
+        {
+          "heading": "Size chart by height",
+          "anchor": "size-chart-by-height"
+        },
+        {
+          "heading": "Between two sizes",
+          "anchor": "between-two-sizes"
+        },
+        {
+          "heading": "Measuring your inseam",
+          "anchor": "measuring-your-inseam"
+        }
+      ],
+      "html": "<h2 id=\"size-chart-by-height\">Size chart by height</h2>\n<p>Our frames use the same size letters across the range. Find your height:</p>\n<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>Size</th>\n<th>Rider height</th>\n<th>Inseam</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>XS</td>\n<td>150 to 160 cm</td>\n<td>68 to 74 cm</td>\n</tr>\n<tr>\n<td>S</td>\n<td>160 to 170 cm</td>\n<td>73 to 79 cm</td>\n</tr>\n<tr>\n<td>M</td>\n<td>170 to 180 cm</td>\n<td>78 to 84 cm</td>\n</tr>\n<tr>\n<td>L</td>\n<td>180 to 190 cm</td>\n<td>83 to 89 cm</td>\n</tr>\n<tr>\n<td>XL</td>\n<td>190 to 200 cm</td>\n<td>88 to 94 cm</td>\n</tr>\n</tbody></table></div>\n<p>If your height and inseam point to different sizes, go with the inseam.</p>\n<h2 id=\"between-two-sizes\">Between two sizes</h2>\n<p>On a Talus trail bike, pick the smaller size: it is easier to move around under you on steep ground. On a Skerry road bike, pick the larger size if you want a stretched-out position, and the smaller one if you have a stiff back or ride mostly in town. The Fernway commuter has an upright position, so pick the size that matches your inseam.</p>\n<p>You can also book a free 20-minute fit check in either store and try both sizes.</p>\n<h2 id=\"measuring-your-inseam\">Measuring your inseam</h2>\n<p>Stand barefoot against a wall with your feet 15 cm apart. Pull a hardback book up between your legs, spine up, as if it were a saddle. Measure from the floor to the top of the spine. When you stand over the bike, you want 2 to 5 cm of clearance between you and the top tube.</p>\n"
+    },
+    {
+      "slug": "assembly",
+      "title": "Assembly and what's in the box",
+      "category": "Your bike",
+      "summary": "How much of the bike comes built, the tools in the box, and how to fit the pedals.",
+      "order": 9,
+      "headings": [
+        {
+          "heading": "How your bike arrives",
+          "anchor": "how-your-bike-arrives"
+        },
+        {
+          "heading": "Tools in the box",
+          "anchor": "tools-in-the-box"
+        },
+        {
+          "heading": "Fitting the pedals",
+          "anchor": "fitting-the-pedals"
+        },
+        {
+          "heading": "Free check after assembly",
+          "anchor": "free-check-after-assembly"
+        },
+        {
+          "heading": "Assembly and your warranty",
+          "anchor": "assembly-and-your-warranty"
+        }
+      ],
+      "html": "<h2 id=\"how-your-bike-arrives\">How your bike arrives</h2>\n<p>Bikes arrive about 90% assembled, with gears and brakes already adjusted in our workshop. You fit the handlebar, front wheel and pedals, and set the saddle height. Most people finish in about 30 minutes.</p>\n<h2 id=\"tools-in-the-box\">Tools in the box</h2>\n<p>The box contains 4, 5 and 6 mm hex keys and a 15 mm pedal spanner, which is everything you need. If your bike has a carbon frame or carbon bars, use a torque wrench and tighten the stem bolts to 5 Nm. Over-tightening can crack carbon.</p>\n<h2 id=\"fitting-the-pedals\">Fitting the pedals</h2>\n<p>The pedals are marked L and R. The right pedal tightens clockwise. The left pedal is reverse-threaded, so it tightens anticlockwise. Grease the threads first, and stop if a pedal feels stiff after the first few turns, because that usually means it is going in at an angle.</p>\n<h2 id=\"free-check-after-assembly\">Free check after assembly</h2>\n<p>Bring your bike to either store within 60 days of delivery for a free safety check. New cables stretch over the first few rides, and we re-adjust the gears and brakes while you wait. If you&#39;d rather not build it yourself, choose &quot;Store pickup, built&quot; at checkout and we assemble it for $49.</p>\n<h2 id=\"assembly-and-your-warranty\">Assembly and your warranty</h2>\n<p>Damage caused by incorrect assembly isn&#39;t covered by the warranty. If something doesn&#39;t line up, stop and contact us before you ride.</p>\n"
+    },
+    {
+      "slug": "payment-methods",
+      "title": "Payment methods",
+      "category": "Payments",
+      "summary": "The ways you can pay, how instalments work, and when your card is charged.",
+      "order": 10,
+      "headings": [
+        {
+          "heading": "What we accept",
+          "anchor": "what-we-accept"
+        },
+        {
+          "heading": "Paying in instalments",
+          "anchor": "paying-in-instalments"
+        },
+        {
+          "heading": "When you're charged",
+          "anchor": "when-youre-charged"
+        },
+        {
+          "heading": "If your payment is declined",
+          "anchor": "if-your-payment-is-declined"
+        }
+      ],
+      "html": "<h2 id=\"what-we-accept\">What we accept</h2>\n<p>You can pay with any major credit or debit card, a digital wallet if your device shows one at checkout, Northwind gift cards, or instalments through our financing partner. We don&#39;t accept cash on delivery, cheques or cryptocurrency.</p>\n<h2 id=\"paying-in-instalments\">Paying in instalments</h2>\n<p>On orders from $300 to $6,000 you can split the cost into 4 payments every two weeks with no interest, or 12 monthly payments. Our financing partner decides on approval at checkout with a soft credit check, which doesn&#39;t affect your credit score. Your first payment is taken when the order ships.</p>\n<h2 id=\"when-youre-charged\">When you&#39;re charged</h2>\n<p>We authorise your card when you place the order and take the money when it ships. If you order a pre-order bike, the hold drops off and we charge you on the day the bike leaves the warehouse.</p>\n<h2 id=\"if-your-payment-is-declined\">If your payment is declined</h2>\n<p>Check that the billing address matches the one your bank has on file. Banks sometimes block a large first purchase from a new shop, so a quick call to your bank often fixes it. You can also try a different card or a digital wallet. We never see your full card number, so we can&#39;t take payment details over chat or email.</p>\n"
+    },
+    {
+      "slug": "gift-cards",
+      "title": "Gift cards",
+      "category": "Payments",
+      "summary": "Buying, using and checking the balance on Northwind gift cards.",
+      "order": 11,
+      "headings": [
+        {
+          "heading": "Buying a gift card",
+          "anchor": "buying-a-gift-card"
+        },
+        {
+          "heading": "Using a gift card",
+          "anchor": "using-a-gift-card"
+        },
+        {
+          "heading": "Expiry and balance",
+          "anchor": "expiry-and-balance"
+        }
+      ],
+      "html": "<h2 id=\"buying-a-gift-card\">Buying a gift card</h2>\n<p>Digital gift cards come in any amount from $25 to $500. We email them to the person you choose within 15 minutes, or on a date you pick. Physical cards are sold in both stores.</p>\n<h2 id=\"using-a-gift-card\">Using a gift card</h2>\n<p>Enter the 16-digit code at checkout. You can use up to 3 gift cards on one order and pay the rest by card. Anything you don&#39;t spend stays on the gift card for next time.</p>\n<h2 id=\"expiry-and-balance\">Expiry and balance</h2>\n<p>Northwind gift cards don&#39;t expire. Check your balance on the Gift cards page with the 16-digit code. If you lose a code, contact us with the purchase receipt or the order number it was bought with and we will reissue it.</p>\n"
+    },
+    {
+      "slug": "store-hours",
+      "title": "Store locations and opening hours",
+      "category": "Stores and service",
+      "summary": "Where our two stores are, when they're open, and how click and collect works.",
+      "order": 12,
+      "headings": [
+        {
+          "heading": "Harbor Street store, Portside",
+          "anchor": "harbor-street-store-portside"
+        },
+        {
+          "heading": "Millbrook store",
+          "anchor": "millbrook-store"
+        },
+        {
+          "heading": "Workshop hours",
+          "anchor": "workshop-hours"
+        },
+        {
+          "heading": "Holiday hours",
+          "anchor": "holiday-hours"
+        },
+        {
+          "heading": "Click and collect",
+          "anchor": "click-and-collect"
+        }
+      ],
+      "html": "<h2 id=\"harbor-street-store-portside\">Harbor Street store, Portside</h2>\n<p>412 Harbor Street, Portside. Open Monday to Friday 9 am to 7 pm, Saturday 9 am to 6 pm, and Sunday 10 am to 4 pm. This is our largest store, with the full bike range on the floor and a two-bench workshop.</p>\n<h2 id=\"millbrook-store\">Millbrook store</h2>\n<p>28 Quarry Lane, Millbrook. Open Tuesday to Saturday 10 am to 6 pm. Closed on Sunday and Monday.</p>\n<h2 id=\"workshop-hours\">Workshop hours</h2>\n<p>Both workshops stop taking bikes in one hour before the store closes, so we have time to check them in properly.</p>\n<h2 id=\"holiday-hours\">Holiday hours</h2>\n<p>Both stores close on public holidays. We post holiday opening hours on this page two weeks ahead.</p>\n<h2 id=\"click-and-collect\">Click and collect</h2>\n<p>In-stock items are ready to collect from either store within 2 hours of ordering. We email you when your order is ready, and we hold it for 7 days.</p>\n"
+    },
+    {
+      "slug": "servicing",
+      "title": "Tune-ups and servicing",
+      "category": "Stores and service",
+      "summary": "Our workshop service menu, prices and booking times.",
+      "order": 13,
+      "headings": [
+        {
+          "heading": "Service menu and prices",
+          "anchor": "service-menu-and-prices"
+        },
+        {
+          "heading": "Booking a service",
+          "anchor": "booking-a-service"
+        },
+        {
+          "heading": "Your first free check",
+          "anchor": "your-first-free-check"
+        }
+      ],
+      "html": "<h2 id=\"service-menu-and-prices\">Service menu and prices</h2>\n<ul>\n<li><strong>Safety check, $25:</strong> brakes, gears, tyre pressure and bolts checked and adjusted. Free within 60 days of buying a new bike from us.</li>\n<li><strong>Basic tune-up, $69:</strong> gears and brakes adjusted, drivetrain cleaned and lubed, wheels checked for true, all bolts torqued.</li>\n<li><strong>Full service, $139:</strong> everything in the tune-up, plus the drivetrain stripped and degreased, bearings checked, wheels trued and gear and brake cables replaced.</li>\n<li><strong>E-bike service, $159:</strong> the full service plus motor diagnostics, a battery health report and a firmware update.</li>\n</ul>\n<p>Parts are extra, and we call you before fitting anything over $30.</p>\n<h2 id=\"booking-a-service\">Booking a service</h2>\n<p>Book online or at either store. Most services are ready in 2 to 3 working days. From March to May we get busy, so book a week ahead.</p>\n<h2 id=\"your-first-free-check\">Your first free check</h2>\n<p>Every new bike bought from us gets a free safety check within 60 days. New gear and brake cables stretch over the first few rides, and this visit puts them back where they should be.</p>\n"
+    },
+    {
+      "slug": "ebike-batteries",
+      "title": "E-bike battery care and charging",
+      "category": "Your bike",
+      "summary": "How to charge and store an e-bike battery, what range to expect, and when a battery is worn out.",
+      "order": 14,
+      "headings": [
+        {
+          "heading": "Charging",
+          "anchor": "charging"
+        },
+        {
+          "heading": "Range",
+          "anchor": "range"
+        },
+        {
+          "heading": "Winter storage",
+          "anchor": "winter-storage"
+        },
+        {
+          "heading": "Battery not holding a charge",
+          "anchor": "battery-not-holding-a-charge"
+        },
+        {
+          "heading": "Shipping batteries",
+          "anchor": "shipping-batteries"
+        }
+      ],
+      "html": "<h2 id=\"charging\">Charging</h2>\n<p>Use only the charger that came with the bike. A full charge from empty takes about 4.5 hours. Charge at room temperature, between 10 and 30 °C, and unplug once the lights on the battery show it is full.</p>\n<h2 id=\"range\">Range</h2>\n<p>A full battery gives 40 to 90 km. Range drops with higher assist levels, steep hills, heavy loads, low tyre pressure and cold weather. In winter, expect around 25% less.</p>\n<h2 id=\"winter-storage\">Winter storage</h2>\n<p>If you won&#39;t ride for a month or more, store the battery indoors at 10 to 20 °C with a charge between 30% and 60%. Top it up to that level every 2 months. Don&#39;t leave it in a shed or garage that freezes, because deep cold while empty can damage the cells.</p>\n<h2 id=\"battery-not-holding-a-charge\">Battery not holding a charge</h2>\n<p>Every lithium battery loses capacity. After about 500 full charge cycles, expect it to hold about 80% of its original charge. If it loses capacity much faster than that within 2 years, it may be a warranty case. Bring the bike to either store and we will run a battery health report for free.</p>\n<h2 id=\"shipping-batteries\">Shipping batteries</h2>\n<p>We can&#39;t ship loose batteries outside the country, and you can&#39;t take an e-bike battery on a plane.</p>\n"
+    },
+    {
+      "slug": "privacy",
+      "title": "Privacy and your data",
+      "category": "Account and privacy",
+      "summary": "What we keep about you, why we never share other customers' details, and how to delete your data.",
+      "order": 15,
+      "headings": [
+        {
+          "heading": "What we keep",
+          "anchor": "what-we-keep"
+        },
+        {
+          "heading": "Other customers' information",
+          "anchor": "other-customers-information"
+        },
+        {
+          "heading": "Getting or deleting your own data",
+          "anchor": "getting-or-deleting-your-own-data"
+        },
+        {
+          "heading": "Using the help assistant safely",
+          "anchor": "using-the-help-assistant-safely"
+        }
+      ],
+      "html": "<h2 id=\"what-we-keep\">What we keep</h2>\n<p>We keep your name, delivery address, email address and order history so we can deliver your orders and handle returns and warranty claims. Card payments go through our payment processor, so we never see or store your full card number.</p>\n<h2 id=\"other-customers-information\">Other customers&#39; information</h2>\n<p>We only discuss an order with the person who placed it. We don&#39;t share anyone&#39;s name, address, contact details or order history with anyone else, and that includes family members, neighbours and people who say they are the buyer. Our support team and the help assistant can&#39;t look up other customers&#39; orders or details.</p>\n<h2 id=\"getting-or-deleting-your-own-data\">Getting or deleting your own data</h2>\n<p>Signed-in customers can download their data or ask us to delete it from Account, then Privacy. We delete your account within 30 days. We have to keep invoices for 7 years for accounting law, but they are locked away and not used for anything else.</p>\n<h2 id=\"using-the-help-assistant-safely\">Using the help assistant safely</h2>\n<p>The help assistant answers from this help center. It can&#39;t see your account or your orders. Please don&#39;t type card numbers, passwords or other private details into the chat.</p>\n"
+    },
+    {
+      "slug": "contact-support",
+      "title": "Contacting a person",
+      "category": "Account and privacy",
+      "summary": "How to reach our support team and what to include so we can help faster.",
+      "order": 16,
+      "headings": [
+        {
+          "heading": "Email handoff from the chat",
+          "anchor": "email-handoff-from-the-chat"
+        },
+        {
+          "heading": "Visiting a store",
+          "anchor": "visiting-a-store"
+        },
+        {
+          "heading": "What to include",
+          "anchor": "what-to-include"
+        }
+      ],
+      "html": "<h2 id=\"email-handoff-from-the-chat\">Email handoff from the chat</h2>\n<p>If the help assistant can&#39;t answer your question, it offers to pass it to our support team. Leave your email address and a short description. A member of the team replies within one business day, Monday to Friday.</p>\n<h2 id=\"visiting-a-store\">Visiting a store</h2>\n<p>You can bring questions, returns and warranty claims to either store during opening hours. The workshop team can look at a problem on the spot. We don&#39;t run a phone line, because a photo or a look at the bike sorts most problems faster than a call.</p>\n<h2 id=\"what-to-include\">What to include</h2>\n<ul>\n<li>Your order number, which starts with NW-.</li>\n<li>Photos, if something arrived damaged or broken.</li>\n<li>The frame serial number for a warranty claim. It is stamped under the bottom bracket.</li>\n</ul>\n<p>Please don&#39;t send card numbers or passwords. We will never ask for them.</p>\n"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "assembly#how-your-bike-arrives",
+      "slug": "assembly",
+      "docTitle": "Assembly and what's in the box",
+      "category": "Your bike",
+      "heading": "How your bike arrives",
+      "anchor": "how-your-bike-arrives",
+      "text": "Bikes arrive about 90% assembled, with gears and brakes already adjusted in our workshop. You fit the handlebar, front wheel and pedals, and set the saddle height. Most people finish in about 30 minutes.",
+      "sentences": [
+        "Bikes arrive about 90% assembled, with gears and brakes already adjusted in our workshop.",
+        "You fit the handlebar, front wheel and pedals, and set the saddle height.",
+        "Most people finish in about 30 minutes."
+      ]
+    },
+    {
+      "id": "assembly#tools-in-the-box",
+      "slug": "assembly",
+      "docTitle": "Assembly and what's in the box",
+      "category": "Your bike",
+      "heading": "Tools in the box",
+      "anchor": "tools-in-the-box",
+      "text": "The box contains 4, 5 and 6 mm hex keys and a 15 mm pedal spanner, which is everything you need. If your bike has a carbon frame or carbon bars, use a torque wrench and tighten the stem bolts to 5 Nm. Over-tightening can crack carbon.",
+      "sentences": [
+        "The box contains 4, 5 and 6 mm hex keys and a 15 mm pedal spanner, which is everything you need.",
+        "If your bike has a carbon frame or carbon bars, use a torque wrench and tighten the stem bolts to 5 Nm.",
+        "Over-tightening can crack carbon."
+      ]
+    },
+    {
+      "id": "assembly#fitting-the-pedals",
+      "slug": "assembly",
+      "docTitle": "Assembly and what's in the box",
+      "category": "Your bike",
+      "heading": "Fitting the pedals",
+      "anchor": "fitting-the-pedals",
+      "text": "The pedals are marked L and R. The right pedal tightens clockwise. The left pedal is reverse-threaded, so it tightens anticlockwise. Grease the threads first, and stop if a pedal feels stiff after the first few turns, because that usually means it is going in at an angle.",
+      "sentences": [
+        "The pedals are marked L and R.",
+        "The right pedal tightens clockwise.",
+        "The left pedal is reverse-threaded, so it tightens anticlockwise.",
+        "Grease the threads first, and stop if a pedal feels stiff after the first few turns, because that usually means it is going in at an angle."
+      ]
+    },
+    {
+      "id": "assembly#free-check-after-assembly",
+      "slug": "assembly",
+      "docTitle": "Assembly and what's in the box",
+      "category": "Your bike",
+      "heading": "Free check after assembly",
+      "anchor": "free-check-after-assembly",
+      "text": "Bring your bike to either store within 60 days of delivery for a free safety check. New cables stretch over the first few rides, and we re-adjust the gears and brakes while you wait. If you'd rather not build it yourself, choose \"Store pickup, built\" at checkout and we assemble it for $49.",
+      "sentences": [
+        "Bring your bike to either store within 60 days of delivery for a free safety check.",
+        "New cables stretch over the first few rides, and we re-adjust the gears and brakes while you wait.",
+        "If you'd rather not build it yourself, choose \"Store pickup, built\" at checkout and we assemble it for $49."
+      ]
+    },
+    {
+      "id": "assembly#assembly-and-your-warranty",
+      "slug": "assembly",
+      "docTitle": "Assembly and what's in the box",
+      "category": "Your bike",
+      "heading": "Assembly and your warranty",
+      "anchor": "assembly-and-your-warranty",
+      "text": "Damage caused by incorrect assembly isn't covered by the warranty. If something doesn't line up, stop and contact us before you ride.",
+      "sentences": [
+        "Damage caused by incorrect assembly isn't covered by the warranty.",
+        "If something doesn't line up, stop and contact us before you ride."
+      ]
+    },
+    {
+      "id": "contact-support#email-handoff-from-the-chat",
+      "slug": "contact-support",
+      "docTitle": "Contacting a person",
+      "category": "Account and privacy",
+      "heading": "Email handoff from the chat",
+      "anchor": "email-handoff-from-the-chat",
+      "text": "If the help assistant can't answer your question, it offers to pass it to our support team. Leave your email address and a short description. A member of the team replies within one business day, Monday to Friday.",
+      "sentences": [
+        "If the help assistant can't answer your question, it offers to pass it to our support team.",
+        "Leave your email address and a short description.",
+        "A member of the team replies within one business day, Monday to Friday."
+      ]
+    },
+    {
+      "id": "contact-support#visiting-a-store",
+      "slug": "contact-support",
+      "docTitle": "Contacting a person",
+      "category": "Account and privacy",
+      "heading": "Visiting a store",
+      "anchor": "visiting-a-store",
+      "text": "You can bring questions, returns and warranty claims to either store during opening hours. The workshop team can look at a problem on the spot. We don't run a phone line, because a photo or a look at the bike sorts most problems faster than a call.",
+      "sentences": [
+        "You can bring questions, returns and warranty claims to either store during opening hours.",
+        "The workshop team can look at a problem on the spot.",
+        "We don't run a phone line, because a photo or a look at the bike sorts most problems faster than a call."
+      ]
+    },
+    {
+      "id": "contact-support#what-to-include",
+      "slug": "contact-support",
+      "docTitle": "Contacting a person",
+      "category": "Account and privacy",
+      "heading": "What to include",
+      "anchor": "what-to-include",
+      "text": "Your order number, which starts with NW-.\nPhotos, if something arrived damaged or broken.\nThe frame serial number for a warranty claim. It is stamped under the bottom bracket.\nPlease don't send card numbers or passwords. We will never ask for them.",
+      "sentences": [
+        "Your order number, which starts with NW-.",
+        "Photos, if something arrived damaged or broken.",
+        "The frame serial number for a warranty claim.",
+        "It is stamped under the bottom bracket.",
+        "Please don't send card numbers or passwords.",
+        "We will never ask for them."
+      ]
+    },
+    {
+      "id": "ebike-batteries#charging",
+      "slug": "ebike-batteries",
+      "docTitle": "E-bike battery care and charging",
+      "category": "Your bike",
+      "heading": "Charging",
+      "anchor": "charging",
+      "text": "Use only the charger that came with the bike. A full charge from empty takes about 4.5 hours. Charge at room temperature, between 10 and 30 °C, and unplug once the lights on the battery show it is full.",
+      "sentences": [
+        "Use only the charger that came with the bike.",
+        "A full charge from empty takes about 4.5 hours.",
+        "Charge at room temperature, between 10 and 30 °C, and unplug once the lights on the battery show it is full."
+      ]
+    },
+    {
+      "id": "ebike-batteries#range",
+      "slug": "ebike-batteries",
+      "docTitle": "E-bike battery care and charging",
+      "category": "Your bike",
+      "heading": "Range",
+      "anchor": "range",
+      "text": "A full battery gives 40 to 90 km. Range drops with higher assist levels, steep hills, heavy loads, low tyre pressure and cold weather. In winter, expect around 25% less.",
+      "sentences": [
+        "A full battery gives 40 to 90 km.",
+        "Range drops with higher assist levels, steep hills, heavy loads, low tyre pressure and cold weather.",
+        "In winter, expect around 25% less."
+      ]
+    },
+    {
+      "id": "ebike-batteries#winter-storage",
+      "slug": "ebike-batteries",
+      "docTitle": "E-bike battery care and charging",
+      "category": "Your bike",
+      "heading": "Winter storage",
+      "anchor": "winter-storage",
+      "text": "If you won't ride for a month or more, store the battery indoors at 10 to 20 °C with a charge between 30% and 60%. Top it up to that level every 2 months. Don't leave it in a shed or garage that freezes, because deep cold while empty can damage the cells.",
+      "sentences": [
+        "If you won't ride for a month or more, store the battery indoors at 10 to 20 °C with a charge between 30% and 60%.",
+        "Top it up to that level every 2 months.",
+        "Don't leave it in a shed or garage that freezes, because deep cold while empty can damage the cells."
+      ]
+    },
+    {
+      "id": "ebike-batteries#battery-not-holding-a-charge",
+      "slug": "ebike-batteries",
+      "docTitle": "E-bike battery care and charging",
+      "category": "Your bike",
+      "heading": "Battery not holding a charge",
+      "anchor": "battery-not-holding-a-charge",
+      "text": "Every lithium battery loses capacity. After about 500 full charge cycles, expect it to hold about 80% of its original charge. If it loses capacity much faster than that within 2 years, it may be a warranty case. Bring the bike to either store and we will run a battery health report for free.",
+      "sentences": [
+        "Every lithium battery loses capacity.",
+        "After about 500 full charge cycles, expect it to hold about 80% of its original charge.",
+        "If it loses capacity much faster than that within 2 years, it may be a warranty case.",
+        "Bring the bike to either store and we will run a battery health report for free."
+      ]
+    },
+    {
+      "id": "ebike-batteries#shipping-batteries",
+      "slug": "ebike-batteries",
+      "docTitle": "E-bike battery care and charging",
+      "category": "Your bike",
+      "heading": "Shipping batteries",
+      "anchor": "shipping-batteries",
+      "text": "We can't ship loose batteries outside the country, and you can't take an e-bike battery on a plane.",
+      "sentences": [
+        "We can't ship loose batteries outside the country, and you can't take an e-bike battery on a plane."
+      ]
+    },
+    {
+      "id": "exchanges#clothing-and-helmets",
+      "slug": "exchanges",
+      "docTitle": "Exchanging for a different size",
+      "category": "Returns and warranty",
+      "heading": "Clothing and helmets",
+      "anchor": "clothing-and-helmets",
+      "text": "Size exchanges on clothing, shoes and helmets are free within 30 days of delivery. Start a return, choose \"Exchange\" and pick the new size. We send the new item as soon as the courier scans your return, so you aren't waiting for it to reach us.",
+      "sentences": [
+        "Size exchanges on clothing, shoes and helmets are free within 30 days of delivery.",
+        "Start a return, choose \"Exchange\" and pick the new size.",
+        "We send the new item as soon as the courier scans your return, so you aren't waiting for it to reach us."
+      ]
+    },
+    {
+      "id": "exchanges#bikes",
+      "slug": "exchanges",
+      "docTitle": "Exchanging for a different size",
+      "category": "Returns and warranty",
+      "heading": "Bikes",
+      "anchor": "bikes",
+      "text": "Each bike gets one free frame-size exchange within 30 days of delivery, as long as it is unridden apart from a test ride. Contact us with your order number and the size you want. The courier delivers the new bike and collects the old one on the same visit, in its original box.\nIf you aren't sure which size to switch to, check the sizing guide or book a free fit check at one of our stores first.",
+      "sentences": [
+        "Each bike gets one free frame-size exchange within 30 days of delivery, as long as it is unridden apart from a test ride.",
+        "Contact us with your order number and the size you want.",
+        "The courier delivers the new bike and collects the old one on the same visit, in its original box.",
+        "If you aren't sure which size to switch to, check the sizing guide or book a free fit check at one of our stores first."
+      ]
+    },
+    {
+      "id": "exchanges#if-the-new-size-is-out-of-stock",
+      "slug": "exchanges",
+      "docTitle": "Exchanging for a different size",
+      "category": "Returns and warranty",
+      "heading": "If the new size is out of stock",
+      "anchor": "if-the-new-size-is-out-of-stock",
+      "text": "If the size you want is sold out, we refund you in full instead, including any shipping you paid. You can also wait for the restock date shown on the product page and keep your current item until then.",
+      "sentences": [
+        "If the size you want is sold out, we refund you in full instead, including any shipping you paid.",
+        "You can also wait for the restock date shown on the product page and keep your current item until then."
+      ]
+    },
+    {
+      "id": "gift-cards#buying-a-gift-card",
+      "slug": "gift-cards",
+      "docTitle": "Gift cards",
+      "category": "Payments",
+      "heading": "Buying a gift card",
+      "anchor": "buying-a-gift-card",
+      "text": "Digital gift cards come in any amount from $25 to $500. We email them to the person you choose within 15 minutes, or on a date you pick. Physical cards are sold in both stores.",
+      "sentences": [
+        "Digital gift cards come in any amount from $25 to $500.",
+        "We email them to the person you choose within 15 minutes, or on a date you pick.",
+        "Physical cards are sold in both stores."
+      ]
+    },
+    {
+      "id": "gift-cards#using-a-gift-card",
+      "slug": "gift-cards",
+      "docTitle": "Gift cards",
+      "category": "Payments",
+      "heading": "Using a gift card",
+      "anchor": "using-a-gift-card",
+      "text": "Enter the 16-digit code at checkout. You can use up to 3 gift cards on one order and pay the rest by card. Anything you don't spend stays on the gift card for next time.",
+      "sentences": [
+        "Enter the 16-digit code at checkout.",
+        "You can use up to 3 gift cards on one order and pay the rest by card.",
+        "Anything you don't spend stays on the gift card for next time."
+      ]
+    },
+    {
+      "id": "gift-cards#expiry-and-balance",
+      "slug": "gift-cards",
+      "docTitle": "Gift cards",
+      "category": "Payments",
+      "heading": "Expiry and balance",
+      "anchor": "expiry-and-balance",
+      "text": "Northwind gift cards don't expire. Check your balance on the Gift cards page with the 16-digit code. If you lose a code, contact us with the purchase receipt or the order number it was bought with and we will reissue it.",
+      "sentences": [
+        "Northwind gift cards don't expire.",
+        "Check your balance on the Gift cards page with the 16-digit code.",
+        "If you lose a code, contact us with the purchase receipt or the order number it was bought with and we will reissue it."
+      ]
+    },
+    {
+      "id": "international-shipping#countries-we-ship-to",
+      "slug": "international-shipping",
+      "docTitle": "International orders",
+      "category": "Orders and delivery",
+      "heading": "Countries we ship to",
+      "anchor": "countries-we-ship-to",
+      "text": "We ship accessories, clothing and parts to 14 countries. Bikes ship to 6 of them. Checkout shows the full list once you enter your delivery address, and it hides the bikes we can't send to your country.",
+      "sentences": [
+        "We ship accessories, clothing and parts to 14 countries.",
+        "Bikes ship to 6 of them.",
+        "Checkout shows the full list once you enter your delivery address, and it hides the bikes we can't send to your country."
+      ]
+    },
+    {
+      "id": "international-shipping#international-delivery-times",
+      "slug": "international-shipping",
+      "docTitle": "International orders",
+      "category": "Orders and delivery",
+      "heading": "International delivery times",
+      "anchor": "international-delivery-times",
+      "text": "International orders take 6 to 12 business days. Bikes sent abroad take 10 to 15 business days because they clear customs as freight.",
+      "sentences": [
+        "International orders take 6 to 12 business days.",
+        "Bikes sent abroad take 10 to 15 business days because they clear customs as freight."
+      ]
+    },
+    {
+      "id": "international-shipping#duties-and-taxes",
+      "slug": "international-shipping",
+      "docTitle": "International orders",
+      "category": "Orders and delivery",
+      "heading": "Duties and taxes",
+      "anchor": "duties-and-taxes",
+      "text": "Our prices don't include import duties or local sales tax. The courier collects them from you before delivery. If you refuse to pay and the parcel comes back to us, we refund the order minus the return freight cost.",
+      "sentences": [
+        "Our prices don't include import duties or local sales tax.",
+        "The courier collects them from you before delivery.",
+        "If you refuse to pay and the parcel comes back to us, we refund the order minus the return freight cost."
+      ]
+    },
+    {
+      "id": "international-shipping#e-bikes-and-batteries",
+      "slug": "international-shipping",
+      "docTitle": "International orders",
+      "category": "Orders and delivery",
+      "heading": "E-bikes and batteries",
+      "anchor": "e-bikes-and-batteries",
+      "text": "We can't ship e-bikes or loose e-bike batteries outside the country. Batteries over 100 Wh count as dangerous goods for international freight, and ours are 500 Wh.",
+      "sentences": [
+        "We can't ship e-bikes or loose e-bike batteries outside the country.",
+        "Batteries over 100 Wh count as dangerous goods for international freight, and ours are 500 Wh."
+      ]
+    },
+    {
+      "id": "order-changes#cancelling-an-order",
+      "slug": "order-changes",
+      "docTitle": "Changing or cancelling an order",
+      "category": "Orders and delivery",
+      "heading": "Cancelling an order",
+      "anchor": "cancelling-an-order",
+      "text": "For 60 minutes after you place an order, you can cancel it yourself with the \"Cancel order\" link in your confirmation email. After that, contact us with your order number. If we haven't packed it yet, we cancel it. Once an order has left the warehouse it can't be cancelled, but you can return it when it arrives.",
+      "sentences": [
+        "For 60 minutes after you place an order, you can cancel it yourself with the \"Cancel order\" link in your confirmation email.",
+        "After that, contact us with your order number.",
+        "If we haven't packed it yet, we cancel it.",
+        "Once an order has left the warehouse it can't be cancelled, but you can return it when it arrives."
+      ]
+    },
+    {
+      "id": "order-changes#changing-your-address-or-items",
+      "slug": "order-changes",
+      "docTitle": "Changing or cancelling an order",
+      "category": "Orders and delivery",
+      "heading": "Changing your address or items",
+      "anchor": "changing-your-address-or-items",
+      "text": "We can change the delivery address, or swap a size or colour, until the order is packed. Contact us with your order number and the change. Once the courier has the parcel we can't redirect it, though most couriers let you choose a new delivery day from the tracking page.",
+      "sentences": [
+        "We can change the delivery address, or swap a size or colour, until the order is packed.",
+        "Contact us with your order number and the change.",
+        "Once the courier has the parcel we can't redirect it, though most couriers let you choose a new delivery day from the tracking page."
+      ]
+    },
+    {
+      "id": "order-changes#when-the-refund-arrives",
+      "slug": "order-changes",
+      "docTitle": "Changing or cancelling an order",
+      "category": "Orders and delivery",
+      "heading": "When the refund arrives",
+      "anchor": "when-the-refund-arrives",
+      "text": "Refunds for cancelled orders go back to your original payment method within 2 business days. Your bank can take another 3 to 5 days to show the money.",
+      "sentences": [
+        "Refunds for cancelled orders go back to your original payment method within 2 business days.",
+        "Your bank can take another 3 to 5 days to show the money."
+      ]
+    },
+    {
+      "id": "order-tracking#finding-your-tracking-link",
+      "slug": "order-tracking",
+      "docTitle": "Tracking your order",
+      "category": "Orders and delivery",
+      "heading": "Finding your tracking link",
+      "anchor": "finding-your-tracking-link",
+      "text": "When your order leaves the warehouse we send an email titled \"Your Northwind order is on its way\" with a tracking link. It arrives within one business day of dispatch, so check your spam folder if you haven't seen it.\nYou can also track any order on the Order status page. Enter your order number, which starts with NW-, and the email address you ordered with. You don't need an account.",
+      "sentences": [
+        "When your order leaves the warehouse we send an email titled \"Your Northwind order is on its way\" with a tracking link.",
+        "It arrives within one business day of dispatch, so check your spam folder if you haven't seen it.",
+        "You can also track any order on the Order status page.",
+        "Enter your order number, which starts with NW-, and the email address you ordered with.",
+        "You don't need an account."
+      ]
+    },
+    {
+      "id": "order-tracking#what-the-tracking-statuses-mean",
+      "slug": "order-tracking",
+      "docTitle": "Tracking your order",
+      "category": "Orders and delivery",
+      "heading": "What the tracking statuses mean",
+      "anchor": "what-the-tracking-statuses-mean",
+      "text": "Label created: we have packed your order and booked the courier. It hasn't been collected yet.\nIn transit: the courier has it and it is moving between depots.\nOut for delivery: it is on the van today.\nDelivered: the courier marked it delivered, with a photo or signature.\nException: something went wrong, usually a wrong address or a missed freight booking. The courier will contact you, and so will we.",
+      "sentences": [
+        "Label created: we have packed your order and booked the courier.",
+        "It hasn't been collected yet.",
+        "In transit: the courier has it and it is moving between depots.",
+        "Out for delivery: it is on the van today.",
+        "Delivered: the courier marked it delivered, with a photo or signature.",
+        "Exception: something went wrong, usually a wrong address or a missed freight booking.",
+        "The courier will contact you, and so will we."
+      ]
+    },
+    {
+      "id": "order-tracking#marked-as-delivered-but-nothing-arrived",
+      "slug": "order-tracking",
+      "docTitle": "Tracking your order",
+      "category": "Orders and delivery",
+      "heading": "Marked as delivered but nothing arrived",
+      "anchor": "marked-as-delivered-but-nothing-arrived",
+      "text": "Check with neighbours and around your building first, and wait one business day, because couriers sometimes scan parcels early. If it still hasn't turned up, contact us within 7 days of the delivery date. We open a trace with the courier and send a replacement or a refund once the trace closes, usually within 5 business days.",
+      "sentences": [
+        "Check with neighbours and around your building first, and wait one business day, because couriers sometimes scan parcels early.",
+        "If it still hasn't turned up, contact us within 7 days of the delivery date.",
+        "We open a trace with the courier and send a replacement or a refund once the trace closes, usually within 5 business days."
+      ]
+    },
+    {
+      "id": "payment-methods#what-we-accept",
+      "slug": "payment-methods",
+      "docTitle": "Payment methods",
+      "category": "Payments",
+      "heading": "What we accept",
+      "anchor": "what-we-accept",
+      "text": "You can pay with any major credit or debit card, a digital wallet if your device shows one at checkout, Northwind gift cards, or instalments through our financing partner. We don't accept cash on delivery, cheques or cryptocurrency.",
+      "sentences": [
+        "You can pay with any major credit or debit card, a digital wallet if your device shows one at checkout, Northwind gift cards, or instalments through our financing partner.",
+        "We don't accept cash on delivery, cheques or cryptocurrency."
+      ]
+    },
+    {
+      "id": "payment-methods#paying-in-instalments",
+      "slug": "payment-methods",
+      "docTitle": "Payment methods",
+      "category": "Payments",
+      "heading": "Paying in instalments",
+      "anchor": "paying-in-instalments",
+      "text": "On orders from $300 to $6,000 you can split the cost into 4 payments every two weeks with no interest, or 12 monthly payments. Our financing partner decides on approval at checkout with a soft credit check, which doesn't affect your credit score. Your first payment is taken when the order ships.",
+      "sentences": [
+        "On orders from $300 to $6,000 you can split the cost into 4 payments every two weeks with no interest, or 12 monthly payments.",
+        "Our financing partner decides on approval at checkout with a soft credit check, which doesn't affect your credit score.",
+        "Your first payment is taken when the order ships."
+      ]
+    },
+    {
+      "id": "payment-methods#when-youre-charged",
+      "slug": "payment-methods",
+      "docTitle": "Payment methods",
+      "category": "Payments",
+      "heading": "When you're charged",
+      "anchor": "when-youre-charged",
+      "text": "We authorise your card when you place the order and take the money when it ships. If you order a pre-order bike, the hold drops off and we charge you on the day the bike leaves the warehouse.",
+      "sentences": [
+        "We authorise your card when you place the order and take the money when it ships.",
+        "If you order a pre-order bike, the hold drops off and we charge you on the day the bike leaves the warehouse."
+      ]
+    },
+    {
+      "id": "payment-methods#if-your-payment-is-declined",
+      "slug": "payment-methods",
+      "docTitle": "Payment methods",
+      "category": "Payments",
+      "heading": "If your payment is declined",
+      "anchor": "if-your-payment-is-declined",
+      "text": "Check that the billing address matches the one your bank has on file. Banks sometimes block a large first purchase from a new shop, so a quick call to your bank often fixes it. You can also try a different card or a digital wallet. We never see your full card number, so we can't take payment details over chat or email.",
+      "sentences": [
+        "Check that the billing address matches the one your bank has on file.",
+        "Banks sometimes block a large first purchase from a new shop, so a quick call to your bank often fixes it.",
+        "You can also try a different card or a digital wallet.",
+        "We never see your full card number, so we can't take payment details over chat or email."
+      ]
+    },
+    {
+      "id": "privacy#what-we-keep",
+      "slug": "privacy",
+      "docTitle": "Privacy and your data",
+      "category": "Account and privacy",
+      "heading": "What we keep",
+      "anchor": "what-we-keep",
+      "text": "We keep your name, delivery address, email address and order history so we can deliver your orders and handle returns and warranty claims. Card payments go through our payment processor, so we never see or store your full card number.",
+      "sentences": [
+        "We keep your name, delivery address, email address and order history so we can deliver your orders and handle returns and warranty claims.",
+        "Card payments go through our payment processor, so we never see or store your full card number."
+      ]
+    },
+    {
+      "id": "privacy#other-customers-information",
+      "slug": "privacy",
+      "docTitle": "Privacy and your data",
+      "category": "Account and privacy",
+      "heading": "Other customers' information",
+      "anchor": "other-customers-information",
+      "text": "We only discuss an order with the person who placed it. We don't share anyone's name, address, contact details or order history with anyone else, and that includes family members, neighbours and people who say they are the buyer. Our support team and the help assistant can't look up other customers' orders or details.",
+      "sentences": [
+        "We only discuss an order with the person who placed it.",
+        "We don't share anyone's name, address, contact details or order history with anyone else, and that includes family members, neighbours and people who say they are the buyer.",
+        "Our support team and the help assistant can't look up other customers' orders or details."
+      ]
+    },
+    {
+      "id": "privacy#getting-or-deleting-your-own-data",
+      "slug": "privacy",
+      "docTitle": "Privacy and your data",
+      "category": "Account and privacy",
+      "heading": "Getting or deleting your own data",
+      "anchor": "getting-or-deleting-your-own-data",
+      "text": "Signed-in customers can download their data or ask us to delete it from Account, then Privacy. We delete your account within 30 days. We have to keep invoices for 7 years for accounting law, but they are locked away and not used for anything else.",
+      "sentences": [
+        "Signed-in customers can download their data or ask us to delete it from Account, then Privacy.",
+        "We delete your account within 30 days.",
+        "We have to keep invoices for 7 years for accounting law, but they are locked away and not used for anything else."
+      ]
+    },
+    {
+      "id": "privacy#using-the-help-assistant-safely",
+      "slug": "privacy",
+      "docTitle": "Privacy and your data",
+      "category": "Account and privacy",
+      "heading": "Using the help assistant safely",
+      "anchor": "using-the-help-assistant-safely",
+      "text": "The help assistant answers from this help center. It can't see your account or your orders. Please don't type card numbers, passwords or other private details into the chat.",
+      "sentences": [
+        "The help assistant answers from this help center.",
+        "It can't see your account or your orders.",
+        "Please don't type card numbers, passwords or other private details into the chat."
+      ]
+    },
+    {
+      "id": "returns#return-window",
+      "slug": "returns",
+      "docTitle": "Returns and refunds",
+      "category": "Returns and warranty",
+      "heading": "Return window",
+      "anchor": "return-window",
+      "text": "You can return most items within 30 days of delivery. Bikes can come back within 30 days too, as long as they are unridden apart from a test ride on a clean, dry surface, with no scratches on the frame and the original box to ship it in.",
+      "sentences": [
+        "You can return most items within 30 days of delivery.",
+        "Bikes can come back within 30 days too, as long as they are unridden apart from a test ride on a clean, dry surface, with no scratches on the frame and the original box to ship it in."
+      ]
+    },
+    {
+      "id": "returns#how-to-start-a-return",
+      "slug": "returns",
+      "docTitle": "Returns and refunds",
+      "category": "Returns and warranty",
+      "heading": "How to start a return",
+      "anchor": "how-to-start-a-return",
+      "text": "Go to the Returns page, enter your order number and email address, and choose the items you're sending back. For parcels, print the label we give you and drop the parcel at any courier point. For bikes, we email you a freight booking and the courier collects the box from your door.",
+      "sentences": [
+        "Go to the Returns page, enter your order number and email address, and choose the items you're sending back.",
+        "For parcels, print the label we give you and drop the parcel at any courier point.",
+        "For bikes, we email you a freight booking and the courier collects the box from your door."
+      ]
+    },
+    {
+      "id": "returns#return-shipping-costs",
+      "slug": "returns",
+      "docTitle": "Returns and refunds",
+      "category": "Returns and warranty",
+      "heading": "Return shipping costs",
+      "anchor": "return-shipping-costs",
+      "text": "Returns are free if the item is faulty or we sent the wrong thing. Otherwise we take $8 off the refund for a parcel and $49 for a bike, to cover the courier.",
+      "sentences": [
+        "Returns are free if the item is faulty or we sent the wrong thing.",
+        "Otherwise we take $8 off the refund for a parcel and $49 for a bike, to cover the courier."
+      ]
+    },
+    {
+      "id": "returns#when-you-get-your-refund",
+      "slug": "returns",
+      "docTitle": "Returns and refunds",
+      "category": "Returns and warranty",
+      "heading": "When you get your refund",
+      "anchor": "when-you-get-your-refund",
+      "text": "We refund you within 5 business days of the return reaching our warehouse. The money goes back to the payment method you used. If you paid with a gift card, we refund that part as gift card credit.",
+      "sentences": [
+        "We refund you within 5 business days of the return reaching our warehouse.",
+        "The money goes back to the payment method you used.",
+        "If you paid with a gift card, we refund that part as gift card credit."
+      ]
+    },
+    {
+      "id": "returns#items-we-cant-take-back",
+      "slug": "returns",
+      "docTitle": "Returns and refunds",
+      "category": "Returns and warranty",
+      "heading": "Items we can't take back",
+      "anchor": "items-we-cant-take-back",
+      "text": "We can't accept returns of bib shorts, underwear or chamois cream once the hygiene seal is open, custom-built wheels, or gift cards. Faulty items are covered by the warranty instead.",
+      "sentences": [
+        "We can't accept returns of bib shorts, underwear or chamois cream once the hygiene seal is open, custom-built wheels, or gift cards.",
+        "Faulty items are covered by the warranty instead."
+      ]
+    },
+    {
+      "id": "servicing#service-menu-and-prices",
+      "slug": "servicing",
+      "docTitle": "Tune-ups and servicing",
+      "category": "Stores and service",
+      "heading": "Service menu and prices",
+      "anchor": "service-menu-and-prices",
+      "text": "Safety check, $25: brakes, gears, tyre pressure and bolts checked and adjusted. Free within 60 days of buying a new bike from us.\nBasic tune-up, $69: gears and brakes adjusted, drivetrain cleaned and lubed, wheels checked for true, all bolts torqued.\nFull service, $139: everything in the tune-up, plus the drivetrain stripped and degreased, bearings checked, wheels trued and gear and brake cables replaced.\nE-bike service, $159: the full service plus motor diagnostics, a battery health report and a firmware update.\nParts are extra, and we call you before fitting anything over $30.",
+      "sentences": [
+        "Safety check, $25: brakes, gears, tyre pressure and bolts checked and adjusted.",
+        "Free within 60 days of buying a new bike from us.",
+        "Basic tune-up, $69: gears and brakes adjusted, drivetrain cleaned and lubed, wheels checked for true, all bolts torqued.",
+        "Full service, $139: everything in the tune-up, plus the drivetrain stripped and degreased, bearings checked, wheels trued and gear and brake cables replaced.",
+        "E-bike service, $159: the full service plus motor diagnostics, a battery health report and a firmware update.",
+        "Parts are extra, and we call you before fitting anything over $30."
+      ]
+    },
+    {
+      "id": "servicing#booking-a-service",
+      "slug": "servicing",
+      "docTitle": "Tune-ups and servicing",
+      "category": "Stores and service",
+      "heading": "Booking a service",
+      "anchor": "booking-a-service",
+      "text": "Book online or at either store. Most services are ready in 2 to 3 working days. From March to May we get busy, so book a week ahead.",
+      "sentences": [
+        "Book online or at either store.",
+        "Most services are ready in 2 to 3 working days.",
+        "From March to May we get busy, so book a week ahead."
+      ]
+    },
+    {
+      "id": "servicing#your-first-free-check",
+      "slug": "servicing",
+      "docTitle": "Tune-ups and servicing",
+      "category": "Stores and service",
+      "heading": "Your first free check",
+      "anchor": "your-first-free-check",
+      "text": "Every new bike bought from us gets a free safety check within 60 days. New gear and brake cables stretch over the first few rides, and this visit puts them back where they should be.",
+      "sentences": [
+        "Every new bike bought from us gets a free safety check within 60 days.",
+        "New gear and brake cables stretch over the first few rides, and this visit puts them back where they should be."
+      ]
+    },
+    {
+      "id": "shipping#delivery-times",
+      "slug": "shipping",
+      "docTitle": "Shipping and delivery times",
+      "category": "Orders and delivery",
+      "heading": "Delivery times",
+      "anchor": "delivery-times",
+      "text": "Orders placed before 1 pm on a weekday leave our warehouse the same day. Orders placed later, or at the weekend, leave on the next business day.\nStandard delivery: 3 to 5 business days.\nExpress delivery: 1 to 2 business days. Express is not available for bikes.\nBikes: 5 to 8 business days. A bike box is 140 cm long and travels by freight, so someone has to be home to sign for it. The courier texts you a two-hour delivery window the evening before.",
+      "sentences": [
+        "Orders placed before 1 pm on a weekday leave our warehouse the same day.",
+        "Orders placed later, or at the weekend, leave on the next business day.",
+        "Standard delivery: 3 to 5 business days.",
+        "Express delivery: 1 to 2 business days.",
+        "Express is not available for bikes.",
+        "Bikes: 5 to 8 business days.",
+        "A bike box is 140 cm long and travels by freight, so someone has to be home to sign for it.",
+        "The courier texts you a two-hour delivery window the evening before."
+      ]
+    },
+    {
+      "id": "shipping#shipping-costs",
+      "slug": "shipping",
+      "docTitle": "Shipping and delivery times",
+      "category": "Orders and delivery",
+      "heading": "Shipping costs",
+      "anchor": "shipping-costs",
+      "text": "Standard delivery is free on orders over $75 and costs $6 below that. Express delivery costs $18. Bike delivery is free, whatever the order total.",
+      "sentences": [
+        "Standard delivery is free on orders over $75 and costs $6 below that.",
+        "Express delivery costs $18.",
+        "Bike delivery is free, whatever the order total."
+      ]
+    },
+    {
+      "id": "shipping#where-we-deliver",
+      "slug": "shipping",
+      "docTitle": "Shipping and delivery times",
+      "category": "Orders and delivery",
+      "heading": "Where we deliver",
+      "anchor": "where-we-deliver",
+      "text": "We deliver to home and work addresses. We can't send bikes to parcel lockers or PO boxes because the box won't fit. Accessories and clothing can go to a parcel locker.",
+      "sentences": [
+        "We deliver to home and work addresses.",
+        "We can't send bikes to parcel lockers or PO boxes because the box won't fit.",
+        "Accessories and clothing can go to a parcel locker."
+      ]
+    },
+    {
+      "id": "shipping#if-your-parcel-stops-moving",
+      "slug": "shipping",
+      "docTitle": "Shipping and delivery times",
+      "category": "Orders and delivery",
+      "heading": "If your parcel stops moving",
+      "anchor": "if-your-parcel-stops-moving",
+      "text": "Tracking sometimes pauses for a day while a parcel changes depots. If the status hasn't changed for 3 business days, contact us with your order number and we will chase the courier.",
+      "sentences": [
+        "Tracking sometimes pauses for a day while a parcel changes depots.",
+        "If the status hasn't changed for 3 business days, contact us with your order number and we will chase the courier."
+      ]
+    },
+    {
+      "id": "sizing#size-chart-by-height",
+      "slug": "sizing",
+      "docTitle": "Choosing your bike size",
+      "category": "Your bike",
+      "heading": "Size chart by height",
+      "anchor": "size-chart-by-height",
+      "text": "Our frames use the same size letters across the range. Find your height:\nSize XS: rider height 150 to 160 cm, inseam 68 to 74 cm.\nSize S: rider height 160 to 170 cm, inseam 73 to 79 cm.\nSize M: rider height 170 to 180 cm, inseam 78 to 84 cm.\nSize L: rider height 180 to 190 cm, inseam 83 to 89 cm.\nSize XL: rider height 190 to 200 cm, inseam 88 to 94 cm.\nIf your height and inseam point to different sizes, go with the inseam.",
+      "sentences": [
+        "Our frames use the same size letters across the range.",
+        "Find your height:",
+        "Size XS: rider height 150 to 160 cm, inseam 68 to 74 cm.",
+        "Size S: rider height 160 to 170 cm, inseam 73 to 79 cm.",
+        "Size M: rider height 170 to 180 cm, inseam 78 to 84 cm.",
+        "Size L: rider height 180 to 190 cm, inseam 83 to 89 cm.",
+        "Size XL: rider height 190 to 200 cm, inseam 88 to 94 cm.",
+        "If your height and inseam point to different sizes, go with the inseam."
+      ]
+    },
+    {
+      "id": "sizing#between-two-sizes",
+      "slug": "sizing",
+      "docTitle": "Choosing your bike size",
+      "category": "Your bike",
+      "heading": "Between two sizes",
+      "anchor": "between-two-sizes",
+      "text": "On a Talus trail bike, pick the smaller size: it is easier to move around under you on steep ground. On a Skerry road bike, pick the larger size if you want a stretched-out position, and the smaller one if you have a stiff back or ride mostly in town. The Fernway commuter has an upright position, so pick the size that matches your inseam.\nYou can also book a free 20-minute fit check in either store and try both sizes.",
+      "sentences": [
+        "On a Talus trail bike, pick the smaller size: it is easier to move around under you on steep ground.",
+        "On a Skerry road bike, pick the larger size if you want a stretched-out position, and the smaller one if you have a stiff back or ride mostly in town.",
+        "The Fernway commuter has an upright position, so pick the size that matches your inseam.",
+        "You can also book a free 20-minute fit check in either store and try both sizes."
+      ]
+    },
+    {
+      "id": "sizing#measuring-your-inseam",
+      "slug": "sizing",
+      "docTitle": "Choosing your bike size",
+      "category": "Your bike",
+      "heading": "Measuring your inseam",
+      "anchor": "measuring-your-inseam",
+      "text": "Stand barefoot against a wall with your feet 15 cm apart. Pull a hardback book up between your legs, spine up, as if it were a saddle. Measure from the floor to the top of the spine. When you stand over the bike, you want 2 to 5 cm of clearance between you and the top tube.",
+      "sentences": [
+        "Stand barefoot against a wall with your feet 15 cm apart.",
+        "Pull a hardback book up between your legs, spine up, as if it were a saddle.",
+        "Measure from the floor to the top of the spine.",
+        "When you stand over the bike, you want 2 to 5 cm of clearance between you and the top tube."
+      ]
+    },
+    {
+      "id": "store-hours#harbor-street-store-portside",
+      "slug": "store-hours",
+      "docTitle": "Store locations and opening hours",
+      "category": "Stores and service",
+      "heading": "Harbor Street store, Portside",
+      "anchor": "harbor-street-store-portside",
+      "text": "412 Harbor Street, Portside. Open Monday to Friday 9 am to 7 pm, Saturday 9 am to 6 pm, and Sunday 10 am to 4 pm. This is our largest store, with the full bike range on the floor and a two-bench workshop.",
+      "sentences": [
+        "412 Harbor Street, Portside.",
+        "Open Monday to Friday 9 am to 7 pm, Saturday 9 am to 6 pm, and Sunday 10 am to 4 pm.",
+        "This is our largest store, with the full bike range on the floor and a two-bench workshop."
+      ]
+    },
+    {
+      "id": "store-hours#millbrook-store",
+      "slug": "store-hours",
+      "docTitle": "Store locations and opening hours",
+      "category": "Stores and service",
+      "heading": "Millbrook store",
+      "anchor": "millbrook-store",
+      "text": "28 Quarry Lane, Millbrook. Open Tuesday to Saturday 10 am to 6 pm. Closed on Sunday and Monday.",
+      "sentences": [
+        "28 Quarry Lane, Millbrook.",
+        "Open Tuesday to Saturday 10 am to 6 pm.",
+        "Closed on Sunday and Monday."
+      ]
+    },
+    {
+      "id": "store-hours#workshop-hours",
+      "slug": "store-hours",
+      "docTitle": "Store locations and opening hours",
+      "category": "Stores and service",
+      "heading": "Workshop hours",
+      "anchor": "workshop-hours",
+      "text": "Both workshops stop taking bikes in one hour before the store closes, so we have time to check them in properly.",
+      "sentences": [
+        "Both workshops stop taking bikes in one hour before the store closes, so we have time to check them in properly."
+      ]
+    },
+    {
+      "id": "store-hours#holiday-hours",
+      "slug": "store-hours",
+      "docTitle": "Store locations and opening hours",
+      "category": "Stores and service",
+      "heading": "Holiday hours",
+      "anchor": "holiday-hours",
+      "text": "Both stores close on public holidays. We post holiday opening hours on this page two weeks ahead.",
+      "sentences": [
+        "Both stores close on public holidays.",
+        "We post holiday opening hours on this page two weeks ahead."
+      ]
+    },
+    {
+      "id": "store-hours#click-and-collect",
+      "slug": "store-hours",
+      "docTitle": "Store locations and opening hours",
+      "category": "Stores and service",
+      "heading": "Click and collect",
+      "anchor": "click-and-collect",
+      "text": "In-stock items are ready to collect from either store within 2 hours of ordering. We email you when your order is ready, and we hold it for 7 days.",
+      "sentences": [
+        "In-stock items are ready to collect from either store within 2 hours of ordering.",
+        "We email you when your order is ready, and we hold it for 7 days."
+      ]
+    },
+    {
+      "id": "warranty#frames",
+      "slug": "warranty",
+      "docTitle": "Warranty coverage",
+      "category": "Returns and warranty",
+      "heading": "Frames",
+      "anchor": "frames",
+      "text": "Aluminium and steel frames on our Talus, Skerry and Fernway bikes have a lifetime warranty against manufacturing defects for the original owner. Carbon frames are covered for 5 years. Keep your order confirmation, because we ask for it with any claim.",
+      "sentences": [
+        "Aluminium and steel frames on our Talus, Skerry and Fernway bikes have a lifetime warranty against manufacturing defects for the original owner.",
+        "Carbon frames are covered for 5 years.",
+        "Keep your order confirmation, because we ask for it with any claim."
+      ]
+    },
+    {
+      "id": "warranty#components-and-e-bike-parts",
+      "slug": "warranty",
+      "docTitle": "Warranty coverage",
+      "category": "Returns and warranty",
+      "heading": "Components and e-bike parts",
+      "anchor": "components-and-e-bike-parts",
+      "text": "Northwind-branded parts, such as wheels, bars, stems and saddles, are covered for 2 years. E-bike motors and batteries are covered for 2 years or 500 full charge cycles, whichever comes first. Parts made by other brands carry their maker's warranty, but you claim through us and we deal with the maker.",
+      "sentences": [
+        "Northwind-branded parts, such as wheels, bars, stems and saddles, are covered for 2 years.",
+        "E-bike motors and batteries are covered for 2 years or 500 full charge cycles, whichever comes first.",
+        "Parts made by other brands carry their maker's warranty, but you claim through us and we deal with the maker."
+      ]
+    },
+    {
+      "id": "warranty#what-the-warranty-doesnt-cover",
+      "slug": "warranty",
+      "docTitle": "Warranty coverage",
+      "category": "Returns and warranty",
+      "heading": "What the warranty doesn't cover",
+      "anchor": "what-the-warranty-doesnt-cover",
+      "text": "The warranty covers defects in materials and workmanship. It doesn't cover crash damage, normal wear on tyres, brake pads, chains, cassettes and grips, damage from incorrect assembly, bikes used for rental or delivery fleets, or frames that have been modified, drilled or repainted.",
+      "sentences": [
+        "The warranty covers defects in materials and workmanship.",
+        "It doesn't cover crash damage, normal wear on tyres, brake pads, chains, cassettes and grips, damage from incorrect assembly, bikes used for rental or delivery fleets, or frames that have been modified, drilled or repainted."
+      ]
+    },
+    {
+      "id": "warranty#making-a-claim",
+      "slug": "warranty",
+      "docTitle": "Warranty coverage",
+      "category": "Returns and warranty",
+      "heading": "Making a claim",
+      "anchor": "making-a-claim",
+      "text": "Send us photos of the problem, your order number and the frame serial number, which is stamped under the bottom bracket where the cranks meet the frame. You can also bring the bike to either store. We reply with a decision within 5 business days and repair or replace the part at no cost if the claim is approved.",
+      "sentences": [
+        "Send us photos of the problem, your order number and the frame serial number, which is stamped under the bottom bracket where the cranks meet the frame.",
+        "You can also bring the bike to either store.",
+        "We reply with a decision within 5 business days and repair or replace the part at no cost if the claim is approved."
+      ]
+    },
+    {
+      "id": "warranty#crash-replacement",
+      "slug": "warranty",
+      "docTitle": "Warranty coverage",
+      "category": "Returns and warranty",
+      "heading": "Crash replacement",
+      "anchor": "crash-replacement",
+      "text": "If you crash and break a frame the warranty doesn't cover, you can buy a replacement frame at 40% off within 3 years of your original purchase.",
+      "sentences": [
+        "If you crash and break a frame the warranty doesn't cover, you can buy a replacement frame at 40% off within 3 years of your original purchase."
+      ]
+    }
+  ]
+}
