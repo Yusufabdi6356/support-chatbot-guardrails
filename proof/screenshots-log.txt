@@ -1,7 +1,7 @@
 proof/screenshots/mobile-01-home.png
 proof/screenshots/mobile-02-menu-open.png
   mobile: delivery answer shows 7 citation markers
-  mobile: new question sits 157px from the top of the viewport
+  mobile: new question sits 185px from the top of the viewport
 proof/screenshots/mobile-03b-answer-in-viewport.png
 proof/screenshots/mobile-03-answer-with-citations.png
 proof/screenshots/mobile-04-freeform-answer.png
@@ -20,7 +20,7 @@ proof/screenshots/mobile-13-help-page-returns.png
   mobile: console errors: Failed to load resource: the server responded with a status of 400 (Bad Request)
 proof/screenshots/desktop-01-home.png
   desktop: delivery answer shows 7 citation markers
-  desktop: new question sits 174px from the top of the viewport
+  desktop: new question sits 193px from the top of the viewport
 proof/screenshots/desktop-03-answer-with-citations.png
 proof/screenshots/desktop-04-freeform-answer.png
   desktop: citation click went to /help/order-changes#cancelling-an-order

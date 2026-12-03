@@ -1,71 +1,138 @@
 @import "tailwindcss";
 
+/*
+ * "Sunset ride": a static warm gradient (dusk orange, ember, amber, teal water)
+ * over a deep teal base, with light surfaces for everything people read.
+ */
 @theme {
-  --color-spruce: #12372f;
-  --color-spruce-2: #1d4d42;
-  --color-spruce-soft: #e3ece8;
-  --color-signal: #f2c230;
-  --color-signal-soft: #fbefc4;
-  --color-paper: #f6f7f5;
-  --color-ink: #17201d;
-  --color-stone: #56625d;
-  --color-line: #d3dbd7;
-  --color-calm: #23527c;
-  --color-calm-soft: #e6eef6;
-  --color-danger: #a33a2a;
+  --color-base: #0f2a33;
+  --color-deep: #0f3d47;
+  --color-deep-2: #155463;
+  --color-ink: #0f2a33;
+  --color-muted: #4a5d63;
+  --color-cream: #fff3e8;
+  --color-peach: #ffe0c2;
+  --color-ember: #f04e23;
+  --color-ember-2: #d63d14;
+  /* Ember dark enough for white button text (5.2:1). */
+  --color-ember-ink: #c2410c;
+  --color-ember-ink-2: #a8360a;
+  --color-sun: #ff7a3d;
+  --color-gold: #ffb23f;
+  --color-sea: #0f9b8e;
 
-  --font-display: var(--font-archivo), ui-sans-serif, system-ui, sans-serif;
-  --font-body: var(--font-atkinson), ui-sans-serif, system-ui, sans-serif;
+  /* Citation chips and tints. */
+  --color-amber-soft: #ffe0c2;
+  --color-amber-ink: #8a3b00;
+  --color-amber-wash: #fff4ea;
+  --color-teal-soft: #d7f3ee;
+  --color-teal-ink: #095c54;
+  --color-teal-wash: #ecf9f6;
+  --color-teal-line: #bfe6df;
+  --color-teal-btn: #095c54;
+  --color-teal-btn-2: #07473f;
 
-  --radius-tool: 4px;
-  --radius-panel: 10px;
+  /* Guardrail replies. */
+  --color-guard: #fff7e8;
+  --color-guard-line: #ffd9a3;
+  --color-guard-icon: #b45309;
+
+  --color-line: #f0dfcf;
+  --color-surface: #fffcf9;
+  --color-danger: #a8321c;
+
+  --font-display: var(--font-unbounded), ui-sans-serif, system-ui, sans-serif;
+  --font-body: var(--font-dm-sans), ui-sans-serif, system-ui, sans-serif;
 }
 
 html {
-  background: var(--color-paper);
-  color: var(--color-ink);
+  background-color: var(--color-base);
+  color: #fff;
 }
 
 body {
+  position: relative;
   font-family: var(--font-body);
   font-size: 1rem;
   line-height: 1.55;
   -webkit-font-smoothing: antialiased;
+  /* No background here: it would paint over the gradient layer below. */
+}
+
+/*
+ * The gradient sits on a fixed layer so the glows stay the size of the
+ * screen on long pages. It never moves. The glows are partly transparent
+ * over the dark base so white text on them keeps at least 4.5:1.
+ */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-color: var(--color-base);
+  background-image:
+    radial-gradient(circle at 0% 0%, rgb(255 122 61 / 0.62) 0, transparent 46%),
+    radial-gradient(circle at 58% 6%, rgb(240 78 35 / 0.5) 0, transparent 40%),
+    radial-gradient(circle at 100% 82%, rgb(15 155 142 / 0.62) 0, transparent 48%),
+    radial-gradient(circle at 18% 100%, rgb(255 178 63 / 0.42) 0, transparent 38%);
 }
 
 .display {
   font-family: var(--font-display);
-  font-stretch: 118%;
-  letter-spacing: -0.01em;
+  letter-spacing: -0.02em;
 }
 
+/* Visible focus on both the dark gradient and the light surfaces. */
 :focus-visible {
-  outline: 3px solid var(--color-signal);
+  outline: 3px solid var(--color-gold);
   outline-offset: 2px;
-  box-shadow: 0 0 0 5px var(--color-spruce);
-  border-radius: 2px;
+  box-shadow: 0 0 0 6px var(--color-base);
 }
 
+/* Text fields: the border turns ember (3.3:1 on white) with a soft halo. */
 input:focus-visible,
 textarea:focus-visible {
-  outline: 2px solid var(--color-spruce);
-  outline-offset: 0;
-  box-shadow: 0 0 0 4px var(--color-signal-soft);
-  border-radius: var(--radius-tool);
+  outline: none;
+  border-color: var(--color-ember) !important;
+  box-shadow: 0 0 0 4px rgb(240 78 35 / 0.22);
+}
+
+/* Frosted glass over the gradient. */
+.glass {
+  background: rgb(255 255 255 / 0.12);
+  border: 1px solid rgb(255 255 255 / 0.32);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+}
+
+/* Horizontal pill row on phones: scrolls, no visible bar. */
+.pill-row {
+  scrollbar-width: none;
+}
+.pill-row::-webkit-scrollbar {
+  display: none;
 }
 
 /* Help-center article body, rendered from markdown at build time. */
+.doc {
+  color: var(--color-ink);
+}
 .doc h2 {
   font-family: var(--font-display);
-  font-stretch: 112%;
   font-weight: 700;
-  font-size: 1.3rem;
-  line-height: 1.25;
-  margin: 2.25rem 0 0.6rem;
-  scroll-margin-top: 6rem;
+  font-size: 1.12rem;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  color: var(--color-deep);
+  margin: 2.1rem 0 0.6rem;
+  scroll-margin-top: 1.5rem;
+}
+.doc h2:first-child {
+  margin-top: 0;
 }
 .doc h2:target {
-  border-left: 5px solid var(--color-signal);
+  border-left: 5px solid var(--color-ember);
   padding-left: 0.65rem;
   margin-left: calc(-0.65rem - 5px);
 }
@@ -79,6 +146,9 @@ textarea:focus-visible {
   list-style: disc;
   padding-left: 1.25rem;
 }
+.doc ul li::marker {
+  color: var(--color-ember);
+}
 .doc ol {
   list-style: decimal;
   padding-left: 1.25rem;
@@ -89,17 +159,23 @@ textarea:focus-visible {
 .doc strong {
   font-weight: 700;
 }
+.doc a {
+  color: var(--color-teal-ink);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
 .doc code {
   font-size: 0.92em;
-  background: var(--color-spruce-soft);
-  padding: 0.05em 0.3em;
-  border-radius: var(--radius-tool);
+  background: var(--color-amber-wash);
+  color: var(--color-amber-ink);
+  padding: 0.05em 0.35em;
+  border-radius: 6px;
 }
 .doc .table-wrap {
   overflow-x: auto;
   margin: 0 0 1rem;
   border: 1px solid var(--color-line);
-  border-radius: var(--radius-tool);
+  border-radius: 14px;
   max-width: 68ch;
 }
 .doc table {
@@ -110,11 +186,11 @@ textarea:focus-visible {
 .doc th,
 .doc td {
   text-align: left;
-  padding: 0.5rem 0.75rem;
+  padding: 0.55rem 0.8rem;
   border-bottom: 1px solid var(--color-line);
 }
 .doc th {
-  background: var(--color-spruce-soft);
+  background: var(--color-amber-wash);
   font-weight: 700;
 }
 .doc tr:last-child td {
@@ -144,7 +220,8 @@ textarea:focus-visible {
   width: 0.5em;
   height: 1.05em;
   vertical-align: -0.15em;
-  background: var(--color-spruce);
+  border-radius: 2px;
+  background: var(--color-ember);
   animation: blink 0.9s steps(1) infinite;
 }
 

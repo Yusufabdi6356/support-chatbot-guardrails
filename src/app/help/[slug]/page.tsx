@@ -23,48 +23,55 @@ export default async function HelpDocPage({ params }: Params) {
   const related = DOCS.filter((d) => d.category === doc.category && d.slug !== doc.slug);
 
   return (
-    <div className="mx-auto max-w-6xl px-4 pt-6 sm:px-6 lg:pt-10">
-      <Link href="/help" className="inline-flex items-center gap-1 rounded-sm text-sm font-bold text-spruce hover:underline">
+    <div className="mx-auto max-w-[1240px] px-4 pt-2 sm:px-8 lg:pt-4">
+      <Link
+        href="/help"
+        className="inline-flex min-h-11 items-center gap-1 rounded-full text-sm font-bold text-white hover:underline"
+      >
         <ChevronLeft aria-hidden className="h-4 w-4" /> Help center
       </Link>
-      <div className="mt-4 grid gap-8 lg:grid-cols-[1fr_17rem] lg:gap-12">
-        <article>
-          <p className="text-sm font-bold text-stone">{doc.category}</p>
-          <h1 className="display mt-1 text-[2rem] font-extrabold leading-[1.05] text-spruce sm:text-[2.5rem]">{doc.title}</h1>
-          <p className="mt-3 max-w-[60ch] text-lg text-stone">{doc.summary}</p>
-          <div className="doc mt-4" dangerouslySetInnerHTML={{ __html: doc.html }} />
+
+      <header className="mt-2 max-w-[48rem]">
+        <p className="text-[13px] font-bold uppercase tracking-[0.08em] text-peach">{doc.category}</p>
+        <h1 className="display mt-2 text-[28px] font-extrabold leading-[1.08] sm:text-[42px]">{doc.title}</h1>
+        <p className="mt-3 max-w-[60ch] text-[17px] leading-relaxed text-cream sm:text-lg">{doc.summary}</p>
+      </header>
+
+      <div className="mt-7 grid gap-5 lg:grid-cols-[minmax(0,1fr)_18rem] lg:gap-8">
+        <article className="rounded-[24px] bg-surface p-5 shadow-[0_24px_50px_-30px_rgb(5_30_35/0.8)] sm:p-8">
+          <div className="doc" dangerouslySetInnerHTML={{ __html: doc.html }} />
         </article>
 
-        <aside className="space-y-6 lg:sticky lg:top-24 lg:self-start">
-          <nav aria-label="On this page" className="rounded-[var(--radius-panel)] border border-line bg-white p-4">
-            <h2 className="mb-2 font-bold">On this page</h2>
-            <ul className="space-y-1.5 text-[0.95rem]">
+        <aside className="space-y-4 lg:sticky lg:top-6 lg:self-start">
+          <nav aria-label="On this page" className="rounded-[22px] bg-surface p-5 text-ink">
+            <h2 className="mb-2 font-bold text-deep">On this page</h2>
+            <ul className="text-[0.95rem]">
               {doc.headings.map((h) => (
                 <li key={h.anchor}>
-                  <a href={`#${h.anchor}`} className="text-spruce hover:underline">
+                  <a href={`#${h.anchor}`} className="inline-flex min-h-11 items-center text-teal-ink hover:underline">
                     {h.heading}
                   </a>
                 </li>
               ))}
             </ul>
           </nav>
-          <div className="rounded-[var(--radius-panel)] bg-spruce p-4 text-white">
+          <div className="rounded-[22px] bg-deep p-5 text-white ring-1 ring-white/20">
             <p className="font-bold">Still stuck?</p>
-            <p className="mt-1 text-[0.95rem] text-white/80">Ask the help desk, or leave your email for a person.</p>
+            <p className="mt-1 text-[0.95rem] text-cream">Ask the help desk, or leave your email for a person.</p>
             <Link
               href="/"
-              className="mt-3 inline-flex h-10 items-center rounded-[var(--radius-tool)] bg-signal px-3 font-bold text-spruce hover:bg-white"
+              className="mt-3 inline-flex min-h-11 items-center rounded-full bg-ember-ink px-4 font-bold text-white transition-colors hover:bg-ember-ink-2"
             >
               Ask a question
             </Link>
           </div>
           {related.length > 0 && (
-            <div>
-              <h2 className="mb-2 font-bold">Also in {doc.category}</h2>
-              <ul className="space-y-1.5 text-[0.95rem]">
+            <div className="rounded-[22px] bg-surface p-5 text-ink">
+              <h2 className="mb-2 font-bold text-deep">Also in {doc.category}</h2>
+              <ul className="text-[0.95rem]">
                 {related.map((d) => (
                   <li key={d.slug}>
-                    <Link href={`/help/${d.slug}`} className="text-spruce hover:underline">
+                    <Link href={`/help/${d.slug}`} className="inline-flex min-h-11 items-center text-teal-ink hover:underline">
                       {d.title}
                     </Link>
                   </li>

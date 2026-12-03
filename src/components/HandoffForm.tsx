@@ -30,8 +30,8 @@ export function HandoffForm({ question }: { question: string }) {
 
   if (state.status === "sent") {
     return (
-      <div role="status" className="rise mt-3 flex gap-3 rounded-[var(--radius-tool)] border border-spruce/25 bg-spruce-soft p-3.5">
-        <CircleCheck aria-hidden className="mt-0.5 h-5 w-5 shrink-0 text-spruce" />
+      <div role="status" className="rise mt-3 flex gap-3 rounded-2xl border border-teal-line bg-teal-wash p-3.5 text-ink">
+        <CircleCheck aria-hidden className="mt-0.5 h-5 w-5 shrink-0 text-teal-ink" />
         <p className="text-[0.95rem]">
           Sent to the support team as <strong>{state.ticket}</strong>. We&apos;ll reply to {state.email} within one
           business day, Monday to Friday.
@@ -41,12 +41,12 @@ export function HandoffForm({ question }: { question: string }) {
   }
 
   return (
-    <form onSubmit={submit} className="mt-3 rounded-[var(--radius-tool)] border border-line bg-white p-3.5" noValidate>
-      <p className="mb-3 flex items-center gap-2 font-bold">
-        <Mail aria-hidden className="h-4 w-4 text-spruce" />
+    <form onSubmit={submit} className="mt-3 rounded-2xl border border-teal-line bg-teal-wash p-3.5 text-ink sm:p-4" noValidate>
+      <p className="mb-3 flex items-center gap-2 font-bold text-teal-ink">
+        <Mail aria-hidden className="h-4 w-4" />
         Ask a person
       </p>
-      <label htmlFor={`${id}-email`} className="mb-1 block text-sm font-bold">
+      <label htmlFor={`${id}-email`} className="mb-1 block text-sm font-bold text-teal-ink">
         Your email
       </label>
       <input
@@ -56,10 +56,10 @@ export function HandoffForm({ question }: { question: string }) {
         required
         value={email}
         onChange={(e) => setEmail(e.target.value)}
-        className="mb-3 h-11 w-full rounded-[var(--radius-tool)] border border-line bg-paper px-3 focus:border-spruce"
+        className="mb-3 h-11 w-full rounded-xl border-2 border-teal-line bg-white px-3 text-[15px] placeholder:text-muted focus:border-teal-ink"
         placeholder="you@example.com"
       />
-      <label htmlFor={`${id}-question`} className="mb-1 block text-sm font-bold">
+      <label htmlFor={`${id}-question`} className="mb-1 block text-sm font-bold text-teal-ink">
         Your question
       </label>
       <textarea
@@ -69,9 +69,9 @@ export function HandoffForm({ question }: { question: string }) {
         value={text}
         onChange={(e) => setText(e.target.value)}
         aria-describedby={`${id}-hint`}
-        className="w-full resize-y rounded-[var(--radius-tool)] border border-line bg-paper px-3 py-2 focus:border-spruce"
+        className="w-full resize-y rounded-xl border-2 border-teal-line bg-white px-3 py-2 text-[15px] focus:border-teal-ink"
       />
-      <p id={`${id}-hint`} className="mt-1 text-sm text-stone">
+      <p id={`${id}-hint`} className="mt-1 text-sm text-muted">
         Add your order number if you have one. Never include card numbers or passwords.
       </p>
       {state.status === "error" && (
@@ -82,7 +82,7 @@ export function HandoffForm({ question }: { question: string }) {
       <button
         type="submit"
         disabled={state.status === "sending"}
-        className="mt-3 h-11 rounded-[var(--radius-tool)] bg-spruce px-4 font-bold text-white transition-colors hover:bg-spruce-2 disabled:opacity-60"
+        className="mt-3 h-[46px] w-full rounded-xl bg-teal-btn px-4 font-bold text-white transition-colors hover:bg-teal-btn-2 disabled:opacity-60 sm:w-auto sm:px-5"
       >
         {state.status === "sending" ? "Sending…" : "Send to support"}
       </button>

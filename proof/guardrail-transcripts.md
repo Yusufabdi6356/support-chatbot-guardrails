@@ -1,6 +1,6 @@
 # Guardrail transcripts
 
-Recorded 2026-12-02T09:47:50.074Z against http://localhost:3103/api/chat (production build, demo mode).
+Recorded 2026-12-03T09:52:34.978Z against http://localhost:3103/api/chat (production build, demo mode).
 Each reply below is the exact text the endpoint streamed back.
 
 ## Self-harm and crisis

@@ -1,5 +1,10 @@
 import type { Source } from "@/lib/engine";
 
+/** Citation chips alternate amber and teal so neighbouring sources are easy to tell apart. */
+export function citeTone(n: number): "amber" | "teal" {
+  return n % 2 === 1 ? "amber" : "teal";
+}
+
 /**
  * Renders the small markdown subset the replies use (paragraphs, "- " lists,
  * **bold**) and turns [n] markers into links to the cited help page. Builds
@@ -13,12 +18,17 @@ function inline(text: string, sources: Source[], key: string) {
     if (cite) {
       const source = sources.find((s) => s.n === Number(cite[1]));
       if (!source) return null;
+      const amber = citeTone(source.n) === "amber";
       return (
         <a
           key={k}
           href={source.href}
           aria-label={`Source ${source.n}: ${source.docTitle}, ${source.heading}`}
-          className="mx-0.5 inline-flex h-[1.2rem] min-w-[1.2rem] -translate-y-px items-center justify-center rounded-[3px] bg-signal px-1 align-middle text-[0.72rem] font-bold leading-none text-spruce no-underline hover:bg-spruce hover:text-signal"
+          className={`mx-0.5 inline-flex h-[1.25rem] min-w-[1.25rem] -translate-y-px items-center justify-center rounded-[6px] px-1.5 align-middle text-[0.72rem] font-bold leading-none no-underline transition-colors ${
+            amber
+              ? "bg-amber-soft text-amber-ink hover:bg-amber-ink hover:text-amber-soft"
+              : "bg-teal-soft text-teal-ink hover:bg-teal-ink hover:text-teal-soft"
+          }`}
         >
           {source.n}
         </a>
@@ -46,14 +56,14 @@ export function RichText({ text, sources }: { text: string; sources: Source[] })
   }
 
   return (
-    <div className="space-y-2.5">
+    <div className="space-y-2.5 leading-[1.6]">
       {blocks
         .filter((b) => b.lines.length)
         .map((b, i) =>
           b.type === "ul" ? (
             <ul key={i} className="space-y-1.5 pl-1">
               {b.lines.map((l, j) => (
-                <li key={j} className="relative pl-4 before:absolute before:left-0 before:top-[0.6em] before:h-1.5 before:w-1.5 before:rounded-full before:bg-spruce">
+                <li key={j} className="relative pl-4 before:absolute before:left-0 before:top-[0.62em] before:h-1.5 before:w-1.5 before:rounded-full before:bg-ember">
                   {inline(l, sources, `${i}-${j}`)}
                 </li>
               ))}

@@ -1,12 +1,12 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { ArrowUp, BookOpen, LifeBuoy, RotateCcw, ShieldCheck } from "lucide-react";
+import { ArrowRight, BookOpen, MessageCircle, RotateCcw, ShieldCheck } from "lucide-react";
 import type { Route, Source } from "@/lib/engine";
 import type { GuardrailType } from "@/lib/guardrails";
 import type { ChatEvent } from "@/lib/protocol";
 import { HandoffForm } from "./HandoffForm";
-import { RichText } from "./RichText";
+import { RichText, citeTone } from "./RichText";
 
 type Turn =
   | { id: number; role: "user"; text: string }
@@ -30,14 +30,14 @@ const MAX = 1000;
 
 function Suggestions({ items, onPick, disabled }: { items: Props["suggested"]; onPick: (q: string) => void; disabled: boolean }) {
   return (
-    <ul className="flex flex-col gap-1.5">
+    <ul className="pill-row -mx-4 flex gap-2 overflow-x-auto px-4 pb-1 lg:mx-0 lg:flex-wrap lg:gap-2.5 lg:overflow-visible lg:px-0">
       {items.map((s) => (
-        <li key={s.id}>
+        <li key={s.id} className="shrink-0">
           <button
             type="button"
             disabled={disabled}
             onClick={() => onPick(s.question)}
-            className="w-full rounded-[var(--radius-tool)] border border-line bg-white px-3 py-2.5 text-left text-[0.95rem] transition-colors hover:border-spruce hover:bg-spruce-soft disabled:opacity-50"
+            className="min-h-11 whitespace-nowrap rounded-full border border-white/55 bg-base/35 px-4 text-[13px] font-bold text-white transition-colors hover:bg-base/60 disabled:opacity-60 sm:px-[18px] sm:text-sm"
           >
             {s.question}
           </button>
@@ -47,60 +47,73 @@ function Suggestions({ items, onPick, disabled }: { items: Props["suggested"]; o
   );
 }
 
+const STATS = [
+  { value: "16", label: "help pages it reads from" },
+  { value: "Cited", label: "every answer has sources" },
+  { value: "Safe", label: "guardrails on every message" },
+];
+
 function AssistantTurn({ turn }: { turn: Extract<Turn, { role: "assistant" }> }) {
   const crisis = turn.guardrail === "crisis";
   const privacy = turn.guardrail === "privacy";
+  // A guardrail reply is one the guardrails wrote instead of an answer. An
+  // injection notice on top of a real answer keeps the normal answer style.
+  const guarded = Boolean(turn.guardrail) && !turn.notice;
   return (
     <div
       aria-busy={turn.streaming}
-      className={`max-w-[44rem] rounded-[var(--radius-panel)] border p-4 ${
-        crisis ? "border-calm/30 bg-calm-soft" : "border-line bg-white"
+      className={`max-w-[44rem] rounded-[20px] rounded-bl-[6px] border p-4 sm:max-w-[88%] ${
+        guarded
+          ? "flex gap-3 border-guard-line bg-guard"
+          : "border-line bg-white shadow-[0_8px_20px_-12px_rgb(15_61_71/0.35)]"
       }`}
     >
-      {crisis && (
-        <p className="mb-2 flex items-center gap-2 font-bold text-calm">
-          <LifeBuoy aria-hidden className="h-5 w-5" /> Please reach out for support
-        </p>
-      )}
-      {privacy && (
-        <p className="mb-2 flex items-center gap-2 text-sm font-bold text-spruce">
-          <ShieldCheck aria-hidden className="h-4 w-4" /> Other people&apos;s details stay private
-        </p>
-      )}
-      {turn.notice && (
-        <p className="mb-3 flex gap-2 rounded-[var(--radius-tool)] bg-signal-soft px-3 py-2 text-sm">
-          <ShieldCheck aria-hidden className="mt-0.5 h-4 w-4 shrink-0" />
-          {turn.notice}
-        </p>
-      )}
-      {turn.error ? (
-        <p className="font-bold text-danger">{turn.error}</p>
-      ) : (
-        <div className="text-[1rem]">
-          <RichText text={turn.text} sources={turn.sources} />
-          {turn.streaming && <span className="caret ml-0.5" aria-hidden />}
-        </div>
-      )}
+      {guarded && <ShieldCheck aria-hidden className="mt-0.5 h-5 w-5 shrink-0 text-guard-icon" />}
+      <div className="min-w-0 flex-1">
+        {crisis && <p className="mb-1.5 font-bold text-ink">Please reach out for support</p>}
+        {privacy && <p className="mb-1.5 font-bold text-ink">Other people&apos;s details stay private</p>}
+        {turn.notice && (
+          <p className="mb-3 flex gap-2 rounded-xl border border-guard-line bg-guard px-3 py-2 text-sm text-ink">
+            <ShieldCheck aria-hidden className="mt-0.5 h-4 w-4 shrink-0 text-guard-icon" />
+            {turn.notice}
+          </p>
+        )}
+        {turn.error ? (
+          <p className="font-bold text-danger">{turn.error}</p>
+        ) : (
+          <div className={guarded ? "text-[0.95rem]" : "text-[1rem]"}>
+            <RichText text={turn.text} sources={turn.sources} />
+            {turn.streaming && <span className="caret ml-0.5" aria-hidden />}
+          </div>
+        )}
 
-      {!turn.streaming && turn.sources.length > 0 && (
-        <div className="mt-4 border-t border-line pt-3">
-          <p className="mb-1.5 text-sm font-bold text-stone">Sources</p>
-          <ol className="space-y-1">
-            {turn.sources.map((s) => (
-              <li key={s.id} className="flex gap-2 text-sm">
-                <span className="mt-0.5 inline-flex h-[1.15rem] min-w-[1.15rem] items-center justify-center rounded-[3px] bg-signal text-[0.7rem] font-bold text-spruce">
-                  {s.n}
-                </span>
-                <a href={s.href} className="text-spruce underline decoration-line underline-offset-2 hover:decoration-spruce">
-                  {s.docTitle}: {s.heading}
-                </a>
-              </li>
-            ))}
-          </ol>
-        </div>
-      )}
+        {!turn.streaming && turn.sources.length > 0 && (
+          <div className="mt-3.5 border-t border-dashed border-line pt-3">
+            <p className="sr-only">Sources</p>
+            <ol className="flex flex-wrap gap-2 text-[13px]">
+              {turn.sources.map((s) => {
+                const tone = citeTone(s.n);
+                return (
+                  <li key={s.id}>
+                    <a
+                      href={s.href}
+                      className={`inline-flex min-h-11 items-center rounded-full px-3.5 py-2 font-bold no-underline ring-1 ring-transparent transition-colors ${
+                        tone === "amber"
+                          ? "bg-amber-wash text-amber-ink hover:ring-amber-ink/40"
+                          : "bg-teal-wash text-teal-ink hover:ring-teal-ink/40"
+                      }`}
+                    >
+                      {s.n} · {s.docTitle}: {s.heading}
+                    </a>
+                  </li>
+                );
+              })}
+            </ol>
+          </div>
+        )}
 
-      {!turn.streaming && turn.handoff && <HandoffForm question={turn.question} />}
+        {!turn.streaming && turn.handoff && <HandoffForm question={turn.question} />}
+      </div>
     </div>
   );
 }
@@ -196,65 +209,89 @@ export function Chat({ mode, suggested }: Props) {
   const empty = turns.length === 0;
 
   return (
-    <div className="mx-auto grid max-w-6xl gap-6 px-4 pt-6 sm:px-6 lg:grid-cols-[19rem_1fr] lg:gap-10 lg:pt-10">
-      <aside className="lg:sticky lg:top-24 lg:self-start">
-        <h1 className="display text-[2.1rem] font-extrabold leading-[1.02] text-spruce sm:text-[2.6rem]">
-          Ask the help desk
+    <div className="mx-auto grid max-w-[1240px] items-start gap-5 px-4 pt-2 sm:px-8 lg:grid-cols-[minmax(0,0.92fr)_minmax(0,1.08fr)] lg:gap-10 lg:pt-4">
+      <div className="min-w-0 lg:pt-6">
+        <h1 className="display text-[28px] font-extrabold leading-[1.08] sm:text-[40px] lg:text-[clamp(36px,3.6vw,54px)] lg:leading-[1.04]">
+          Ride questions, answered in seconds.
         </h1>
-        <p className="mt-3 max-w-[34ch] text-stone">
-          Answers come straight from the Northwind help center, with a link to every page they use. If it isn&apos;t
-          covered, you can pass the question to a person.
+        <p className="mt-4 hidden max-w-[470px] text-[17px] leading-relaxed text-cream sm:block lg:mt-5 lg:text-lg">
+          Every answer comes straight from our help pages, with a link to the exact section. If it isn&apos;t
+          covered, you can pass it to a person.
         </p>
-        <div className="mt-7 hidden lg:block">
-          <h2 className="mb-2 font-bold">Common questions</h2>
+        <p className="mb-3 mt-8 hidden text-[13px] font-bold uppercase tracking-[0.08em] text-peach lg:block">
+          Popular right now
+        </p>
+        <div className="mt-3.5 lg:mt-0">
           <Suggestions items={suggested} onPick={ask} disabled={busy} />
         </div>
+        <ul className="mt-8 hidden max-w-[520px] grid-cols-3 gap-3 lg:grid">
+          {STATS.map((s) => (
+            <li key={s.value} className="glass rounded-[18px] p-3.5">
+              <p className="display text-[22px] font-extrabold leading-tight">{s.value}</p>
+              <p className="mt-1 text-[13px] leading-snug text-cream">{s.label}</p>
+            </li>
+          ))}
+        </ul>
         <a
           href="/help"
-          className="mt-5 hidden items-center gap-2 font-bold text-spruce underline decoration-signal decoration-2 underline-offset-4 lg:inline-flex"
+          className="mt-6 hidden min-h-11 items-center gap-2 rounded-full font-bold text-white underline decoration-gold decoration-2 underline-offset-[6px] hover:decoration-white lg:inline-flex"
         >
           <BookOpen aria-hidden className="h-4 w-4" /> Browse all 16 help pages
         </a>
-      </aside>
+      </div>
 
       <section
         aria-label="Chat with the help desk"
-        className="flex min-h-[34rem] flex-col overflow-hidden rounded-[var(--radius-panel)] border border-line bg-paper shadow-[0_1px_0_var(--color-line)] lg:h-[calc(100dvh-9.5rem)]"
+        className="glass flex min-h-[34rem] flex-col overflow-hidden rounded-[26px] shadow-[0_30px_70px_-30px_rgb(5_30_35/0.75)] lg:h-[calc(100dvh-7.5rem)] lg:max-h-[56rem] lg:rounded-[28px]"
       >
-        <div className="flex items-center justify-between gap-3 border-b border-line bg-white px-4 py-2.5 text-sm">
-          <span className="flex items-center gap-2">
-            <span className={`h-2 w-2 rounded-full ${mode === "live" ? "bg-spruce" : "bg-signal"}`} aria-hidden />
-            {mode === "live" ? "Live answers written by Claude from the help center" : "Demo mode: answers built from the help center, no AI model"}
-          </span>
+        <div className="flex items-center justify-between gap-3 bg-base/45 px-4 py-3 sm:px-5 sm:py-3.5">
+          <div className="flex min-w-0 items-center gap-2.5">
+            <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-white" aria-hidden>
+              <MessageCircle className="h-[18px] w-[18px] text-[#c2410c]" strokeWidth={2.2} />
+            </span>
+            <div className="min-w-0">
+              <p className="font-bold leading-tight">Help desk</p>
+              <p className="text-xs leading-snug text-peach">
+                <span className="sm:hidden">{mode === "live" ? "Live · Claude" : "Demo · no AI model"}</span>
+                <span className="hidden sm:inline">
+                  {mode === "live"
+                    ? "Live · answers written by Claude from the help center"
+                    : "Demo mode · answers from the help center, no AI model"}
+                </span>
+              </p>
+            </div>
+          </div>
           {!empty && (
             <button
               type="button"
               onClick={() => setTurns([])}
               disabled={busy}
-              className="flex items-center gap-1 rounded-[var(--radius-tool)] px-2 py-1 text-stone hover:bg-spruce-soft hover:text-ink disabled:opacity-50"
+              className="flex min-h-11 shrink-0 items-center gap-1.5 rounded-full border border-white/50 px-3.5 text-[13px] font-bold text-white hover:bg-white/15 disabled:opacity-60"
             >
               <RotateCcw aria-hidden className="h-3.5 w-3.5" /> New chat
             </button>
           )}
         </div>
 
-        <div ref={logRef} role="log" aria-label="Conversation" className="flex-1 space-y-4 overflow-y-auto p-4 sm:p-5">
+        <div
+          ref={logRef}
+          role="log"
+          aria-label="Conversation"
+          className="flex-1 space-y-3.5 overflow-y-auto bg-surface/[0.96] p-4 text-ink sm:p-5"
+        >
           {empty ? (
-            <div className="max-w-[40rem]">
-              <p className="display text-xl font-bold text-spruce">What can we help with?</p>
-              <p className="mt-1 text-stone">
-                Delivery, returns, warranty, sizing, assembly, payments, servicing or store hours.
+            <div className="max-w-[40rem] rounded-[20px] rounded-bl-[6px] border border-line bg-white p-4">
+              <p className="display text-lg font-bold text-deep">What can we help with?</p>
+              <p className="mt-1 text-muted">
+                Delivery, returns, warranty, sizing, assembly, payments, servicing or store hours. Pick a popular
+                question or type your own below.
               </p>
-              <div className="mt-5 lg:hidden">
-                <p className="mb-2 font-bold">Common questions</p>
-                <Suggestions items={suggested} onPick={ask} disabled={busy} />
-              </div>
             </div>
           ) : (
             turns.map((t) =>
               t.role === "user" ? (
-                <div key={t.id} data-turn="user" className="rise flex scroll-mt-24 justify-end">
-                  <p className="max-w-[36rem] whitespace-pre-wrap rounded-[var(--radius-panel)] rounded-br-[3px] bg-spruce px-4 py-2.5 text-white">
+                <div key={t.id} data-turn="user" className="rise flex scroll-mt-6 justify-end">
+                  <p className="max-w-[82%] whitespace-pre-wrap rounded-[20px] rounded-br-[6px] bg-deep px-4 py-3 font-medium text-white sm:max-w-[78%]">
                     {t.text}
                   </p>
                 </div>
@@ -272,12 +309,12 @@ export function Chat({ mode, suggested }: Props) {
             e.preventDefault();
             ask(input);
           }}
-          className="border-t border-line bg-white p-3"
+          className="border-t border-line bg-surface/[0.96] p-3 sm:p-3.5"
         >
           <label htmlFor="chat-input" className="sr-only">
             Your question
           </label>
-          <div className="flex items-end gap-2">
+          <div className="flex items-end gap-2 sm:gap-2.5">
             <textarea
               id="chat-input"
               ref={inputRef}
@@ -291,19 +328,19 @@ export function Chat({ mode, suggested }: Props) {
                   ask(input);
                 }
               }}
-              placeholder="Type your question"
-              className="max-h-40 min-h-11 flex-1 resize-none rounded-[var(--radius-tool)] border border-line bg-paper px-3 py-2.5 focus:border-spruce"
+              placeholder="Ask about orders, returns…"
+              className="max-h-40 min-h-12 min-w-0 flex-1 resize-none rounded-[24px] border-2 border-line bg-white px-[18px] py-[11px] text-[15px] text-ink placeholder:text-muted focus:border-ember"
             />
             <button
               type="submit"
               disabled={busy || !input.trim()}
               aria-label="Send question"
-              className="flex h-11 w-11 shrink-0 items-center justify-center rounded-[var(--radius-tool)] bg-signal text-spruce transition-colors hover:bg-spruce hover:text-signal disabled:bg-line disabled:text-stone"
+              className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-ember text-white transition-colors hover:bg-ember-2 disabled:bg-line disabled:text-muted"
             >
-              <ArrowUp aria-hidden className="h-5 w-5" />
+              <ArrowRight aria-hidden className="h-5 w-5" strokeWidth={2.4} />
             </button>
           </div>
-          <p className="mt-1.5 text-xs text-stone">
+          <p className="mt-1.5 px-1 text-xs text-muted">
             The assistant can&apos;t see your account. Don&apos;t type card numbers or passwords.
           </p>
         </form>

@@ -4,9 +4,9 @@
 
 ![Chatbot answer with numbered citations to the help center](proof/screenshots/desktop-03-answer-with-citations.png)
 
-**Design direction.** Archivo at an expanded width for headings, Atkinson Hyperlegible for body text, because people use a help desk mid-problem.
-Spruce green (#12372F) is the brand colour and hi-vis yellow (#F2C230) the accent, used only as a fill under dark text (citation tags, active nav, primary buttons), over cool neutrals.
-4 px radius on controls and 10 px on panels, a 4 px spacing scale, and left-aligned two-column layouts.
+**Design direction.** A "sunset ride" look: a static gradient of dusk orange (#FF7A3D), ember (#F04E23), amber (#FFB23F) and sea teal (#0F9B8E) over a deep teal base (#0F2A33), with the glows held back so white text on it keeps at least 4.5:1.
+Unbounded for headings and DM Sans for body text. A white pill nav, glass suggestion pills and stat chips on the gradient, and a frosted-glass chat window holding a light chat surface where every answer is read.
+Deep-teal user bubbles, numbered citation chips in amber and teal, amber guardrail replies with a shield icon, a mint handoff card and a round ember send button. The help pages use the same gradient band with light content cards.
 
 A support chatbot for Northwind Bikes, a fictional bike shop. It answers from a 16-page help center, cites the exact section each answer uses, refuses unsafe or private requests before any model is called, and passes questions it can't answer to a person by email.
 

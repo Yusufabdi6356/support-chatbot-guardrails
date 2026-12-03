@@ -1,0 +1,30 @@
+375 focus order:
+  Skip to content | outline solid 3px rgb(255, 178, 63) | shadow rgb(15, 42, 51) 0px 0px 0px 6px
+  Northwind Help | outline solid 3px rgb(255, 178, 63) | shadow rgb(15, 42, 51) 0px 0px 0px 6px
+  Open menu | outline solid 3px rgb(255, 178, 63) | shadow rgb(15, 42, 51) 0px 0px 0px 6px
+  How long does delivery take? | outline solid 3px rgb(255, 178, 63) | shadow rgb(15, 42, 51) 0px 0px 0px 6px
+  What is your return policy? | outline solid 3px rgb(255, 178, 63) | shadow rgb(15, 42, 51) 0px 0px 0px 6px
+  What does the warranty cover | outline solid 3px rgb(255, 178, 63) | shadow rgb(15, 42, 51) 0px 0px 0px 6px
+  What size bike do I need? | outline solid 3px rgb(255, 178, 63) | shadow rgb(15, 42, 51) 0px 0px 0px 6px
+  Do bikes arrive assembled? | outline solid 3px rgb(255, 178, 63) | shadow rgb(15, 42, 51) 0px 0px 0px 6px
+  Which payment methods do you | outline solid 3px rgb(255, 178, 63) | shadow rgb(15, 42, 51) 0px 0px 0px 6px
+  How do I track my order? | outline solid 3px rgb(255, 178, 63) | shadow rgb(15, 42, 51) 0px 0px 0px 6px
+  What are your store hours? | outline solid 3px rgb(255, 178, 63) | shadow rgb(15, 42, 51) 0px 0px 0px 6px
+  chat-input | outline none 3px rgb(15, 42, 51) | shadow rgba(240, 78, 35, 0.22) 0px 0px 0px 4px
+  Skip to contentNorthwind Hel | outline none 3px rgb(255, 255, 255) | shadow none
+  Skip to content | outline solid 3px rgb(255, 178, 63) | shadow rgb(15, 42, 51) 0px 0px 0px 6px
+1440 focus order:
+  Skip to content | outline solid 3px rgb(255, 178, 63) | shadow rgb(15, 42, 51) 0px 0px 0px 6px
+  Northwind Help | outline solid 3px rgb(255, 178, 63) | shadow rgb(15, 42, 51) 0px 0px 0px 6px
+  Ask a question | outline solid 3px rgb(255, 178, 63) | shadow rgb(15, 42, 51) 0px 0px 0px 6px
+  Help center | outline solid 3px rgb(255, 178, 63) | shadow rgb(15, 42, 51) 0px 0px 0px 6px
+  Stores and hours | outline solid 3px rgb(255, 178, 63) | shadow rgb(15, 42, 51) 0px 0px 0px 6px
+  Contact a person | outline solid 3px rgb(255, 178, 63) | shadow rgb(15, 42, 51) 0px 0px 0px 6px
+  How long does delivery take? | outline solid 3px rgb(255, 178, 63) | shadow rgb(15, 42, 51) 0px 0px 0px 6px
+  What is your return policy? | outline solid 3px rgb(255, 178, 63) | shadow rgb(15, 42, 51) 0px 0px 0px 6px
+  What does the warranty cover | outline solid 3px rgb(255, 178, 63) | shadow rgb(15, 42, 51) 0px 0px 0px 6px
+  What size bike do I need? | outline solid 3px rgb(255, 178, 63) | shadow rgb(15, 42, 51) 0px 0px 0px 6px
+  Do bikes arrive assembled? | outline solid 3px rgb(255, 178, 63) | shadow rgb(15, 42, 51) 0px 0px 0px 6px
+  Which payment methods do you | outline solid 3px rgb(255, 178, 63) | shadow rgb(15, 42, 51) 0px 0px 0px 6px
+  How do I track my order? | outline solid 3px rgb(255, 178, 63) | shadow rgb(15, 42, 51) 0px 0px 0px 6px
+  What are your store hours? | outline solid 3px rgb(255, 178, 63) | shadow rgb(15, 42, 51) 0px 0px 0px 6px
