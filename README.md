@@ -1,5 +1,9 @@
 # Northwind Bikes Help
 
+**Live demo:** https://support-chatbot-blond.vercel.app (demo mode, made-up data)
+
+![Chatbot answer with numbered citations to the help center](proof/screenshots/desktop-03-answer-with-citations.png)
+
 **Design direction.** Archivo at an expanded width for headings, Atkinson Hyperlegible for body text, because people use a help desk mid-problem.
 Spruce green (#12372F) is the brand colour and hi-vis yellow (#F2C230) the accent, used only as a fill under dark text (citation tags, active nav, primary buttons), over cool neutrals.
 4 px radius on controls and 10 px on panels, a 4 px spacing scale, and left-aligned two-column layouts.
