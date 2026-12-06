@@ -3,7 +3,7 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { docsByCategory, DOCS } from "@/lib/help-data";
 
-export const metadata: Metadata = { title: "Help center" };
+export const metadata: Metadata = { title: "Help center", alternates: { canonical: "/help" } };
 
 export default function HelpIndex() {
   const groups = docsByCategory();

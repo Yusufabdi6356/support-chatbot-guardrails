@@ -13,8 +13,9 @@ export function generateStaticParams() {
 export const dynamicParams = false;
 
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
-  const doc = getDoc((await params).slug);
-  return doc ? { title: doc.title, description: doc.summary } : {};
+  const { slug } = await params;
+  const doc = getDoc(slug);
+  return doc ? { title: doc.title, description: doc.summary, alternates: { canonical: `/help/${slug}` }, openGraph: { title: doc.title, description: doc.summary, url: `/help/${slug}` } } : {};
 }
 
 export default async function HelpDocPage({ params }: Params) {

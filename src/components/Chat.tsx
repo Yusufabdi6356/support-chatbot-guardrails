@@ -24,7 +24,11 @@ type Turn =
       error?: string;
     };
 
-type Props = { mode: "demo" | "live"; suggested: { id: string; question: string }[] };
+type Props = {
+  mode: "demo" | "live";
+  suggested: { id: string; question: string }[];
+  seed?: { question: string; text: string; sources: Source[] };
+};
 
 const MAX = 1000;
 
@@ -118,8 +122,15 @@ function AssistantTurn({ turn }: { turn: Extract<Turn, { role: "assistant" }> })
   );
 }
 
-export function Chat({ mode, suggested }: Props) {
-  const [turns, setTurns] = useState<Turn[]>([]);
+export function Chat({ mode, suggested, seed }: Props) {
+  const [turns, setTurns] = useState<Turn[]>(() =>
+    seed
+      ? [
+          { id: -2, role: "user", text: seed.question },
+          { id: -1, role: "assistant", question: seed.question, text: seed.text, sources: seed.sources, handoff: false, streaming: false },
+        ]
+      : [],
+  );
   const [input, setInput] = useState("");
   const [busy, setBusy] = useState(false);
   const logRef = useRef<HTMLDivElement>(null);
@@ -131,10 +142,26 @@ export function Chat({ mode, suggested }: Props) {
     if (el) el.scrollTop = el.scrollHeight;
   }, [turns]);
 
+  // Type the seeded answer in once, so the first screen shows the desk answering.
+  useEffect(() => {
+    if (!seed || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    let shown = 0;
+    update(-1, () => ({ text: "", streaming: true }));
+    const timer = window.setInterval(() => {
+      shown = Math.min(seed.text.length, shown + 6);
+      update(-1, () => ({ text: seed.text.slice(0, shown), streaming: shown < seed.text.length }));
+      if (shown >= seed.text.length) window.clearInterval(timer);
+    }, 24);
+    return () => window.clearInterval(timer);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
   // On small screens the page scrolls, not the log: bring each new question into view once.
   const turnCount = turns.length;
+  const seededCount = useRef(turnCount);
   useEffect(() => {
     const el = logRef.current;
+    if (seededCount.current >= 0) return void (seededCount.current = -1); // not on the seeded first render
     if (!el || turnCount === 0 || window.matchMedia("(min-width: 1024px)").matches) return;
     const questions = el.querySelectorAll("[data-turn='user']");
     const last = questions[questions.length - 1];

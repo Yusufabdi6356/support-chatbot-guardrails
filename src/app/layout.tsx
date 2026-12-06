@@ -6,9 +6,25 @@ import "./globals.css";
 const unbounded = Unbounded({ subsets: ["latin"], weight: ["600", "700", "800"], variable: "--font-unbounded" });
 const dmSans = DM_Sans({ subsets: ["latin"], weight: ["400", "500", "700"], variable: "--font-dm-sans" });
 
+const SITE_URL = "https://support-chatbot-blond.vercel.app";
+const DESCRIPTION = "Ask the Northwind Bikes help desk about delivery, returns, warranty, sizing and servicing. Every answer cites the help page it came from.";
+
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: { default: "Northwind Bikes Help", template: "%s | Northwind Bikes Help" },
-  description: "Ask the Northwind Bikes help desk about delivery, returns, warranty, sizing and servicing.",
+  description: DESCRIPTION,
+  robots: { index: true, follow: true },
+  openGraph: { type: "website", siteName: "Northwind Bikes Help", title: "Northwind Bikes Help", description: DESCRIPTION },
+  twitter: { card: "summary_large_image", title: "Northwind Bikes Help", description: DESCRIPTION },
+};
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: "Northwind Bikes Help",
+  url: SITE_URL,
+  description: DESCRIPTION,
+  publisher: { "@type": "Organization", name: "Northwind Bikes (fictional demo shop)" },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -29,6 +45,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <p>412 Harbor Street, Portside &amp; 28 Quarry Lane, Millbrook</p>
           </div>
         </footer>
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       </body>
     </html>
   );
